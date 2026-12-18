@@ -1,0 +1,5 @@
+Geometry	M₀ (10²⁰ N m)	South (%)	Nulls	Scene 6 (mm)	GNSS (mm)	Tsunami (mm)	Gain	Left out
+Two faults, joint	12.10	2.8	78	66.9	10.3	107	1.71	1.112
+Two faults, bent	12.18	4.1	66	66.5	10.2	106	1.76	1.095
+Continued plane, joint	6.76	18.5	0	127.3	12.3	160	0	1.008
+Continued plane, north	5.43	0		141.3	13.7	139	1.73	0.958

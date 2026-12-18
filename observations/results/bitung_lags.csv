@@ -1,0 +1,8 @@
+series,start_min,end_min,lag_rad_minus_ras_min,correlation
+IOC,45,230,3.104535,0.9795069
+IOC,50,105,3.206049,0.9861885
+IOC,30,240,3.09344,0.9798492
+IOC,60,300,3.150097,0.9774336
+comparison,30,240,3.15,0.9787394
+comparison,40,180,3.1,0.9784068
+comparison,60,300,3.2,0.9734573

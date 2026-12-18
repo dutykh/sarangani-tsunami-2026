@@ -1,0 +1,2 @@
+spacing_m,depth_m,wavelength_m,analytic_gain,interior_wave_max_error,constant_max_error
+500.0,3000.0,24000.0,0.7549397087141312,1.4499512701604544e-13,2.220446049250313e-16

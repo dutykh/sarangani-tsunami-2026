@@ -1,0 +1,6 @@
+model,insar_vr,insar_max_model_m,insar_max_obs_m,uplift_rms_m,uplift_mean_model_m,uplift_mean_obs_m,pgen_model_ENU_mm,pgen_obs_ENU_mm
+USGS v1,0.724,0.52,1.11,1.81,0.26,1.97,-3/122/112,-31/167/70
+source 3,0.965,0.98,1.11,1.39,0.74,1.97,-28/162/71,-31/167/70
+source 4,0.967,0.98,1.11,1.43,0.66,1.97,-29/157/71,-31/167/70
+R1 regional only,0.718,0.69,1.11,1.61,0.47,1.97,10/149/189,-31/167/70
+R2 regional only (ABIC),0.594,0.81,1.11,1.64,0.43,1.97,-2/167/199,-31/167/70

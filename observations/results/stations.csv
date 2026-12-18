@@ -1,0 +1,128 @@
+code,name,country,latitude,longitude,distance_km,ioc_status
+davo,Davao_PH,Philippines,7.1537,125.6629,185.39,1
+TBSSI,"Talengen Tourism Pier, North Sulawesi",Indonesia,3.590355,125.566576,230.45,1
+BETSI,"Port of Beo, North Sulawesi",Indonesia,4.230185,126.788043,244.95,1
+bitu,Bitung,Indonesia,1.438944,125.190431,462.86,1
+KMMSI,"Port of Kema Fishing, North Sulawesi",Indonesia,1.357959,125.076832,471.63,1
+MRTMI,"Port of Bere-Bere, North Maluku",Indonesia,2.388924,128.666864,536.49,1
+ms006,"Lahad Datu, Sabah",Malaysia,5.075556,119.0775,664.45,1
+AMTSI,"Port of Ampana, Central Sulawesi",Indonesia,-0.847262,121.600753,813.05,1
+lega,Legaspi,Philippines,13.146214,123.758117,851.14,1
+ms005,"Kudat, Sabah",Malaysia,6.877886,116.845969,918.55,1
+pele,Peleliu,Palau Islands,7.049024,134.266476,1030.57,1
+mala,Malakal,Palau Islands,7.3282,134.4502,1055.54,1
+luba,Lubang,Philippines,13.818444,120.202225,1057.22,1
+kame,Kamesang,Palau Islands,7.495995,134.485261,1062.72,1
+imek,Imekang,Palau Islands,7.537222,134.624993,1078.71,1
+ambon,Ambon,Indonesia,-3.683333,128.18333,1089.06,1
+mani,Manila,Philippines,14.5822,120.9716,1094.15,1
+dgum,DART West of Agana,Guam,12.985,132.165,1132.29,1
+dgum2,DART West of Agana,USA,12.985,132.165,1132.29,1
+subi,Subic_Bay,Philippines,14.8167,120.2833,1150.04,1
+tnan,Nansha Taiping Island,Taiwan (Province of China),10.3736,114.3603,1291.53,1
+curri,Currimao,Philippines,18.016667,120.483333,1467.32,1
+yapi,Yap Island,Micronesia,9.5142,138.1246,1504.54,1
+saum,Saumlaki,Indonesia,-7.982725,131.2905722,1661.03,1
+SRMPI,"Port of Sarmi, Papua",Indonesia,-1.85802,138.75323,1732.5,1
+dphi,DART NE of Manila,Philippines,20.6906,132.1636,1845.04,1
+tlan,Lanyu,Taiwan (Province of China),22.0577,121.5079,1869.43,1
+thou,Houbihu,Taiwan (Province of China),21.9458,120.7453,1875.84,1
+lemba,Lembar,Indonesia,-8.730905556,116.07225,1879.11,1
+tsyu,Syunguangzuei,Taiwan (Province of China),21.9856,120.7119,1881.01,1
+tdos,Dongshadao(Pratas),Taiwan (Province of China),20.7,116.69,1906.41,1
+tdaw,Dawn,Taiwan (Province of China),22.3375,120.8972,1914.08,1
+tfan,Fangliao,Taiwan (Province of China),22.3636,120.5931,1924.78,1
+txil,Xiao Liuqiu,Taiwan (Province of China),22.3533,120.3833,1929.41,1
+beno,Benoa,Indonesia,-8.7666,115.2166,1934.32,1
+tlyu,Lyudao,Taiwan (Province of China),22.6605,121.473,1935.71,1
+KUTBI,"Pier of PPI Kedonganan, Bali",Indonesia,-8.757512,115.166372,1936.64,1
+tdon,Donggang,Taiwan (Province of China),22.4651,120.4383,1939.86,1
+quin,Qui_Nhon,Viet Nam,13.7751,109.2543,1954.54,1
+tfug,Fugang,Taiwan (Province of China),22.7908,121.1931,1956.03,1
+tkao,Kaohsiung,Taiwan (Province of China),22.6144,120.2883,1960.01,1
+sura,Surabaya,Indonesia,-7.19996944,112.74058611,1972.99,1
+GRJJI,"Port of Grajagan, East Java",Indonesia,-8.599004,114.22604,1983.51,1
+tyon,Yongan,Taiwan (Province of China),22.8189,120.1975,1984.43,1
+tche,Chenggong,Taiwan (Province of China),23.0972,121.3799,1985.19,1
+txig,Xiaogang,Taiwan (Province of China),23.1589,121.4036,1991.4,1
+tanp,Anping,Taiwan (Province of China),22.9883,120.1497,2003.88,1
+tsic,Sicao,Taiwan (Province of China),23.0236,120.1119,2008.72,1
+PAYJI,"Teluk Love, Payangan Beach, East Java",Indonesia,-8.438192,113.580529,2013.82,1
+tshi,Shihti,Taiwan (Province of China),23.4947,121.5062,2025.86,1
+tjia,Jiangjun,Taiwan (Province of China),23.2116,120.083,2029.63,1
+tdoj,Dongjidao,Taiwan (Province of China),23.2546,119.6678,2046.34,1
+tcim,Cimei,Taiwan (Province of China),23.19,119.42,2047.16,1
+vung,Vung Tau,Viet Nam,10.34,107.071,2048.74,1
+tdog,Dongshih,Taiwan (Province of China),23.45,120.1394,2053.57,1
+twun,Wungang,Taiwan (Province of China),23.4667,120.1225,2055.82,1
+tboz,Bozihlia,Taiwan (Province of China),23.6186,120.1375,2071.68,1
+thua,Hualien,Taiwan (Province of China),23.9806,121.6236,2076.6,1
+tpen,Penghu,Taiwan (Province of China),23.5619,119.5782,2081.68,1
+ishig,Ishigakijima,Japan,24.33,124.16,2084.95,1
+tmai,Mailiao,Taiwan (Province of China),23.7861,120.1603,2089.03,1
+tjib,Jibei,Taiwan (Province of China),23.7386,119.6132,2099.42,1
+darw,Darwin_AU,Australia,-12.4719,130.8458,2108.87,1
+thep,Heping Port,Taiwan (Province of China),24.3031,121.7561,2109.43,1
+tluk,Lukang,Taiwan (Province of China),24.0849,120.4204,2114.4,1
+ttai,Taichung Port,Taiwan (Province of China),24.2878,120.5331,2133.51,1
+prig,Prigi,Indonesia,-8.2833,111.7333,2136.72,1
+tsua,Su-ao,Taiwan (Province of China),24.5925,121.8658,2139.22,1
+sema,Semarang,Indonesia,-6.9479,110.42012,2141.06,1
+twai,Waipu,Taiwan (Province of China),24.6514,120.7714,2167.28,1
+twus,Wushih,Taiwan (Province of China),24.8686,121.8396,2169.93,1
+tful,Fulong,Taiwan (Province of China),25.0217,121.9503,2184.9,1
+thsi,Hsinchu,Taiwan (Province of China),24.8486,120.9206,2185.4,1
+qing,Qinglan,China,19.57,110.82,2187.66,1
+quar,Quarry Bay,Hong Kong - China,22.2911111,114.2133333,2191.41,1
+tlon,Longdong,Taiwan (Province of China),25.0975,121.9181,2193.74,1
+tzha,ZhangTanLi,Taiwan (Province of China),25.1406,121.7998,2200.42,1
+tkee,Keelung,Taiwan (Province of China),25.155,121.7522,2202.8,1
+shek,Shek Pik,Hong Kong - China,22.220278,113.894444,2203.33,1
+tlia,Liaoluowan,Taiwan (Province of China),24.4075,118.4267,2207.98,1
+tjhu,Jhuwei,Taiwan (Province of China),25.1181,121.2433,2208.1,1
+tdas,Danshuei,Taiwan (Province of China),25.1757,121.4248,2210.91,1
+tdan,Danhai,Taiwan (Province of China),25.1839,121.4075,2212.13,1
+tshu,Shueitou,Taiwan (Province of China),24.4211,118.2892,2214.15,1
+TASJI,"Baron Beach, Yogyakarta",Indonesia,-8.131006,110.54849,2217.99,1
+tlin,Linshanbi,Taiwan (Province of China),25.2839,121.5103,2221.17,1
+GESJI,"Gesing Beach, Panggang, Yogyakarta",Indonesia,-8.107678,110.468404,2222.68,1
+shen,Shenzhen,China,22.47,113.88,2227.07,1
+dtru,DART North of Manus Is,Papua New Guinea,4.0183,145.54,2276.34,1
+dtru2,DART North of Manus Is,USA,4.0183,145.54,2276.34,1
+zhap,Zhapo,China,21.58,111.82,2277.71,1
+naha,Naha,Japan,26.21,127.67,2308.55,1
+guam,Guam (Apra Harbor),USA,13.438,144.652,2317.05,1
+guam2,Guam (Apra Harbor),USA,13.438,144.652,2317.05,1
+cili,Cilacap,Indonesia,-7.75,109,2318.46,1
+pagb,"Pago Bay, Guam",USA,13.4283,144.797,2331.4,1
+tmat,Matsu,Taiwan (Province of China),26.1617,119.9428,2350.06,1
+rota,Rota,Mariana Islands,14.139018,145.143961,2394.4,1
+koli,"Kolinamil, Jakarta Port",Indonesia,-6.10667,106.89083,2399.98,1
+djve,DART NNE of Dampier,Australia,-15.0234,117.9418,2423.47,1
+djve2,DART NNE of Dampier,Australia,-15.0234,117.9418,2423.47,1
+CIDJI,"Jayanti Beach, West Java",Indonesia,-7.49917,107.386866,2442.04,1
+ms004,Pulau Perhentian,Malaysia,5.9326,102.766667,2466.04,1
+TINI,Tinian,Mariana Islands,14.964091,145.623462,2476.66,1
+saip,Saipan,Mariana Islands,15.2266,145.7416,2499.72,1
+groo,Groote Eylandt,Australia,-13.86,136.4158,2500.74,1
+TLBJI,"KEK Tanjung Lesung, Banten",Indonesia,-6.48,105.6592,2537.41,1
+trst,Torres_Strait_AU,Australia,-10.5865,142.2219,2617.49,1
+lomb,Lombrum_Manus_Is_PG,Papua New Guinea,-2.0421,147.3737,2620.16,1
+brom,Broome_AU,Australia,-18.0008,122.2186,2642.63,1
+djvw,DART NW of Dampier,Australia,-13.9908,110.097,2733.07,1
+djvw2,DART NW of Dampier,Australia,-13.9908,110.097,2733.07,1
+ms002,"Kerachut, Penang",Malaysia,5.451019,100.182219,2752.83,1
+ffcj,Flying Fish Cove Jetty_Christmas_Is_AU,Australia,-10.4294,105.6694,2790.13,1
+chrs,Christmas_Island_AU,Australia,-10.4294,105.6693,2790.14,1
+dryu,DART Southeast of Miyazaki,USA,28.8906,135.0219,2794.14,1
+dryu2,DART Southeast of Miyazaki,USA,28.8906,135.0219,2794.14,1
+lank,Langkawi,Malaysia,6.416,99.7667,2797.79,1
+ms001,"Porto Malai, Langkawi",Malaysia,6.257092,99.734422,2801.26,1
+ENGSI,"Port of Malakoni, Enggano, Bengkulu",Indonesia,-5.34599,102.277817,2806.57,1
+pass,"Bungus, Padang, West Sumatra",Indonesia,-1.030151,100.395641,2835.84,1
+pada,Padang,Indonesia,-0.95,100.3667,2836.6,1
+ms003,Pulau Perak,Malaysia,5.684183,98.938797,2889.8,1
+SUBSI,"Pier of Air Bangis, West Sumatra",Indonesia,0.214497,99.36575,2914.01,1
+abur,Aburatsu,Japan,31.58,131.41,2963.76,1
+chuu,Chuuk,Micronesia,7.4536833,151.8982417,2972.05,1
+PEISI,"Pier of Pei-pei, West Sumatra",Indonesia,-1.778939,99.247019,2981.32,1

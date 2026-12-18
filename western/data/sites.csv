@@ -1,0 +1,15 @@
+site,kind,observed_m,lon_deg,lat_deg
+"Kiamba gauge (PHIVOLCS, NCEI position)",gauge,1.48,124.62,5.99
+Kiamba gauge (model point of A.R.),gauge,1.48,124.591667,5.969444
+"Maasim gauge (PHIVOLCS, NCEI position)",gauge,0.48,124.99,5.86
+"Kalamansig gauge (PHIVOLCS, NCEI position)",gauge,0.84,124.05,6.55
+Kalamansig gauge (NAMRIA crest),gauge,0.59,124.05,6.55
+"Santa Clara, Kalamansig (run-up, 163 m inland)",field,1.8,124.0595,6.5395
+"Salaman, Lebak (run-up, 18 m inland)",field,2.5,124.0543,6.6077
+"Lanzones, Lebak (run-up, 15 m inland)",field,2.2,124.05,6.61
+"Tibpuan, Lebak (run-up, 14 m inland)",field,1.7,124.05,6.63
+"Palimbang (run-up, position approximate)",field,2.4,124.19,6.21
+"San Roque, Palimbang (run-up, 9 m inland)",field,1.3,124.2805,6.1557
+"Kinodalan, Lebak (run-up, 16 m inland)",field,1.6,124.0413,6.6571
+"General Santos (wave height, PHIVOLCS via GEER)",field,2.5,125.17,6.1
+"Gumasa, Glan (eyewitness wave height)",field,0.6,125.3,5.8

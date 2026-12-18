@@ -1,0 +1,6 @@
+SD01 SD01 0 bathy.SD01.grd disp.SD01.list
+SD02 SD01 0 bathy.SD02.grd disp.SD02.list
+SD03 SD02 0 bathy.SD03.grd disp.SD03.list
+SD04 SD02 0 bathy.SD04.grd disp.SD04.list
+SD05 SD02 0 bathy.SD05.grd disp.SD05.list
+SD06 SD02 0 bathy.SD06.grd disp.SD06.list

@@ -1,0 +1,47 @@
+46
+3.590278 125.581944 1 #original Talengen (TBSSI)
+7.154167 125.665278 2 #original Davao (davo)
+1.437500 125.188889 3 #original Bitung (bitu)
+1.358333 125.084722 4 #original Kema (KMMSI)
+12.991670 132.225000 5 #original DART 52405
+7.341670 134.425000 6 #original Malakal (mala)
+5.969444 124.591667 11 #original Kiamba (PHIVOLCS 1.48 m)
+6.547222 124.045833 12 #original Kalamansig (PHIVOLCS 0.84 m)
+5.851389 124.990278 13 #original Maasim (PHIVOLCS 0.48 m)
+6.891670 122.025000 14 #original Zamboanga (PHIVOLCS 0.25 m)
+6.948611 126.218056 15 #original Mati (PHIVOLCS 0.21 m)
+5.829167 125.200000 16 #original Glan (uplift site, offshore)
+3.605556 125.494444 21 #original Tahuna (BMKG 0.30 m)
+2.730000 125.410000 22 #original Ulu Siau (BMKG 0.18 m)
+3.990000 126.670000 23 #original Melonguane (BMKG 0.32 m)
+1.450000 121.950000 24 #original Paleleh (BMKG 0.45 m)
+0.900000 123.180000 25 #original Tanjung Sidupa (BMKG 0.32 m)
+1.670000 127.580000 26 #original Loloda (BMKG 0.09 m)
+0.810000 127.380000 27 #original Ternate (BMKG 0.14 m)
+3.590278 125.576389 101 #corrected Talengen deeper companion, deeper companion to very shallow nearest wet cell
+7.152778 125.662500 102 #corrected Davao wet proxy, wet companion to dry exact coordinate
+1.075000 121.962500 124 #corrected Paleleh wet proxy, wet companion to dry exact coordinate
+3.585420 125.593750 401 #COMCOT point 1
+7.147920 125.672920 402 #COMCOT point 2
+1.427080 125.172920 403 #COMCOT point 3
+1.356250 125.089580 404 #COMCOT point 4
+12.991670 132.225000 405 #COMCOT point 5
+7.341670 134.425000 406 #COMCOT point 6
+5.970833 124.620833 407 #COMCOT point 7
+6.552080 124.027080 408 #COMCOT point 8
+5.845833 124.979167 409 #COMCOT point 9
+6.891670 122.025000 410 #COMCOT point 10
+6.935420 126.218750 411 #COMCOT point 11
+5.839580 125.197920 412 #COMCOT point 12
+3.589580 125.564580 501 #GeoClaw gauge 1
+7.152080 125.664580 502 #GeoClaw gauge 2
+1.439580 125.193750 503 #GeoClaw gauge 3
+1.360420 125.081250 504 #GeoClaw gauge 4
+12.991670 132.225000 505 #GeoClaw gauge 5
+7.325000 134.458330 506 #GeoClaw gauge 6
+5.977080 124.618750 511 #GeoClaw gauge 11
+6.547920 124.047920 512 #GeoClaw gauge 12
+5.860420 124.985420 513 #GeoClaw gauge 13
+6.891670 122.075000 514 #GeoClaw gauge 14
+6.943750 126.222920 515 #GeoClaw gauge 15
+5.831250 125.197920 516 #GeoClaw gauge 16

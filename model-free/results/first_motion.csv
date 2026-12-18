@@ -1,0 +1,16 @@
+code,sensor,grade,first_polarity,resolved_lobe_polarity,first_extremum_min,first_extremum_m,first_amplitude_unc_m
+davo,ra2,B,negative,negative,36.3,-0.07138,0.06576
+davo,rad,B,negative,negative,37.3,-0.0646,0.07501
+davo,ras,B,negative,negative,36.3,-0.06577,0.08139
+TBSSI,rad,B,uncertain,negative,24.3,-0.08593,0.02587
+bitu,rad,B,positive,positive,58.2,0.05775,0.0064
+bitu,ras,B,positive,positive,58.3,0.08771,0.0075
+KMMSI,rad,C,uncertain,positive,55.3,0.08982,0.02466
+MRTMI,rad,C,uncertain,positive,78.3,0.10827,0.0396
+mala,ra2,B,positive,positive,107.4,0.02402,0.005
+mala,ra3,B,positive,positive,107.3,0.01797,0.00391
+mala,rad,B,positive,positive,107.3,0.0196,0.00388
+kame,rad,C,uncertain,positive,106.3,0.01633,0.00421
+imek,rad,C,uncertain,positive,101.3,0.01961,0.0066
+52405,NDBC_T2,B,positive,,91.3,0.00914,0.0015
+21420,NDBC_T2,C,uncertain,positive,204.3,0.00105,0.00066

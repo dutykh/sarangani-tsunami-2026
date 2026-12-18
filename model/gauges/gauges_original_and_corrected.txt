@@ -1,0 +1,42 @@
+41
+3.588888889 125.566666667 2001 # corrected set, gauge 1: Talengen, nearest positive-depth cell. Gauge file by Dr. Denys Dutykh (Mathematics Department, Khalifa University of Science and Technology, Abu Dhabi, UAE)
+3.590277778 125.576388889 2101 # corrected set, gauge 101: Talengen deeper companion, deeper companion to very shallow nearest wet cell
+7.153700000 125.662900000 2002 # corrected set, gauge 2: Davao, exact station coordinate
+7.152777778 125.662500000 2102 # corrected set, gauge 102: Davao wet proxy, wet companion to dry exact coordinate
+1.437500000 125.188889000 2003 # corrected set, gauge 3: Bitung, as supplied
+1.358333000 125.084722000 2004 # corrected set, gauge 4: Kema, as supplied
+12.991670000 132.225000000 2005 # corrected set, gauge 5: DART 52405, as supplied
+7.341670000 134.425000000 2006 # corrected set, gauge 6: Malakal, as supplied
+5.969444000 124.591667000 2011 # corrected set, gauge 11: Kiamba, as supplied
+6.547222000 124.045833000 2012 # corrected set, gauge 12: Kalamansig, as supplied
+5.851389000 124.990278000 2013 # corrected set, gauge 13: Maasim, as supplied
+6.891670000 122.025000000 2014 # corrected set, gauge 14: Zamboanga, as supplied
+6.948611000 126.218056000 2015 # corrected set, gauge 15: Mati, as supplied
+5.829167000 125.200000000 2016 # corrected set, gauge 16: Glan, as supplied
+3.605556000 125.494444000 2021 # corrected set, gauge 21: Tahuna, as supplied
+2.729166667 125.412500000 2022 # corrected set, gauge 22: Ulu Siau, nearest cell at least 5 m deep
+3.990000000 126.670000000 2023 # corrected set, gauge 23: Melonguane, as supplied
+1.045000000 121.954830000 2024 # corrected set, gauge 24: Paleleh, exact station coordinate
+1.075000000 121.962500000 2124 # corrected set, gauge 124: Paleleh wet proxy, wet companion to dry exact coordinate
+0.925000000 123.162500000 2025 # corrected set, gauge 25: Tanjung Sidupa, nearest cell at least 5 m deep
+1.650000000 127.537500000 2026 # corrected set, gauge 26: Loloda, nearest cell at least 5 m deep
+0.812500000 127.400000000 2027 # corrected set, gauge 27: Ternate, nearest cell at least 5 m deep
+3.590278 125.581944 1 #Talengen (TBSSI)
+7.154167 125.665278 2 #Davao (davo)
+1.437500 125.188889 3 #Bitung (bitu)
+1.358333 125.084722 4 #Kema (KMMSI)
+12.991670 132.225000 5 #DART 52405
+7.341670 134.425000 6 #Malakal (mala)
+5.969444 124.591667 11 #Kiamba (PHIVOLCS 1.48 m)
+6.547222 124.045833 12 #Kalamansig (PHIVOLCS 0.84 m)
+5.851389 124.990278 13 #Maasim (PHIVOLCS 0.48 m)
+6.891670 122.025000 14 #Zamboanga (PHIVOLCS 0.25 m)
+6.948611 126.218056 15 #Mati (PHIVOLCS 0.21 m)
+5.829167 125.200000 16 #Glan (uplift site, offshore)
+3.605556 125.494444 21 #Tahuna (BMKG 0.30 m)
+2.730000 125.410000 22 #Ulu Siau (BMKG 0.18 m)
+3.990000 126.670000 23 #Melonguane (BMKG 0.32 m)
+1.450000 121.950000 24 #Paleleh (BMKG 0.45 m)
+0.900000 123.180000 25 #Tanjung Sidupa (BMKG 0.32 m)
+1.670000 127.580000 26 #Loloda (BMKG 0.09 m)
+0.810000 127.380000 27 #Ternate (BMKG 0.14 m)

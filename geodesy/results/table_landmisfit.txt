@@ -1,0 +1,6 @@
+Source	Scene 6 (mm)	Scene 7 (mm)	GNSS (mm)	χ²	M₀ (10²⁰ N m)
+KK, USGS plane	57.5	43.0	12.8	3195	7.51
+KK, best plane	75.7	42.0	6.6	3385	7.97
+KK, all data	75.6	42.2	6.9	3429	8.15
+USGS v1	155.5	43.7	25.6	4091	5.99
+USGS v2	210.1	43.8	25.3	4599	5.94

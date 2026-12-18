@@ -1,0 +1,11 @@
+grid,reference,area,n_wet,wet_land_disagree_pct,median_signed_m,median_abs_m,p90_abs_m,rms_m
+SD01,gebco,whole,1297394,0.32,-0.56,2.78,20.64,27.41
+SD01,gebco,ridge,10425,0.12,-0.72,3.53,15.67,11.67
+SD01,gebco,talaud,9386,0.48,-1.08,2.44,12.86,8.24
+SD01,gebco,davao,2515,0.2,-1.08,3.11,17.63,11.96
+SD01,gebco,kiamba,1597,0.26,-2.61,5.03,16.31,12.22
+SD02,gebco,whole,1167514,0.44,-1.14,40.04,200.09,148.71
+SD02,gebco,ridge,92371,0.21,-1.79,32.24,160.85,134.28
+SD02,gebco,talaud,83642,1.05,2.84,45.92,215.45,145.29
+SD02,gebco,davao,22646,0.28,2.62,36.69,165.98,148.01
+SD02,gebco,kiamba,13450,4.35,-35.53,122.4,554.59,311.29

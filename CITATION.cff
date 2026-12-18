@@ -1,0 +1,55 @@
+# Dr. Denys Dutykh (Mathematics Department, Khalifa University of Science and Technology, Abu Dhabi, UAE)
+# Dr. Amin Rashidi (Institute of Geophysics, University of Tehran, Tehran, Iran)
+cff-version: 1.2.0
+message: "If you use these codes or these data, please cite them as given below; the article they accompany is under review."
+title: "The tsunami of the 7 June 2026 Sarangani earthquake: codes and data"
+type: software
+authors:
+  - family-names: Dutykh
+    given-names: Denys
+    affiliation: "Mathematics Department, Khalifa University of Science and Technology, Abu Dhabi, United Arab Emirates"
+    orcid: "https://orcid.org/0000-0001-5247-2788"
+  - family-names: Rashidi
+    given-names: Amin
+    affiliation: "Institute of Geophysics, University of Tehran, Tehran, Iran"
+repository-code: "https://github.com/dutykh/sarangani-tsunami-2026"
+doi: 10.5281/zenodo.25386763
+url: "https://doi.org/10.5281/zenodo.25386763"
+license: LGPL-2.1-only
+version: 1.0.0
+date-released: "2026-12-18"
+keywords:
+  - tsunami
+  - sarangani-earthquake
+  - mindanao
+  - sea-level-records
+  - normal-modes
+  - trapped-waves
+  - finite-fault-inversion
+  - insar
+  - gnss
+  - unit-sources
+  - jagurs
+  - gebco
+  - reproducible-research
+abstract: >-
+  Codes and data of the article "The tsunami of the 7 June 2026 Mw 7.8 Sarangani earthquake: basin modes,
+  ridge-trapped waves and limits on southern rupture" by D. Dutykh and A. Rashidi: the processed coastal and
+  deep-ocean sea-level records, the field, GNSS and radar data in reduced form, the finite-fault slip models
+  and their seabed displacements, the depth grids and settings of the nested tsunami model, the responses of
+  186 Gaussian unit sources at the gauges, and the computations behind every figure and table of the article,
+  from the normal modes of Davao Gulf and the waves trapped on the Sangihe ridge to the joint land-and-sea
+  inversions and the null tests of southern rupture.
+references:
+  - type: article
+    title: "The tsunami of the 7 June 2026 Mw 7.8 Sarangani earthquake: basin modes, ridge-trapped waves and limits on southern rupture"
+    authors:
+      - family-names: Dutykh
+        given-names: Denys
+        affiliation: "Mathematics Department, Khalifa University of Science and Technology, Abu Dhabi, United Arab Emirates"
+        orcid: "https://orcid.org/0000-0001-5247-2788"
+      - family-names: Rashidi
+        given-names: Amin
+        affiliation: "Institute of Geophysics, University of Tehran, Tehran, Iran"
+    year: 2026
+    status: submitted

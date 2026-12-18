@@ -1,0 +1,48 @@
+Point-source optima
+        selection  n      lat        lon  mean_excess_min  n_in_2  near_area_km2
+              all 12 5.393750 125.031250         5.615275       4    8702.652611
+     no_indonesia  9 5.577083 125.110417         2.240737       3    4343.023414
+        no_kiamba 11 5.393750 125.039583         5.877269       3    9255.641607
+          neither  8 5.493750 125.143750         2.199996       2    3809.398933
+philippine_agency  6 5.618750 124.889583         0.863889       4    4303.950919
+   no_weak_onsets 10 5.431250 125.097917         3.658330       2    6421.677332
+Maximum over 351 station pairs, tandag to sidupa, 107 s
+Maximum over 66 station pairs, DART to tandag, 103 s
+Absolute differences in point-source times over 324 pairs, median 0.5497, 90th percentile 1.4000, maximum 1.8670 min
+Talengen forward times at one tenth of maximum uplift
+         source  forward_minutes
+    USGS_v1_p10        33.033000
+KK_USGSGRID_p10        34.400000
+    KK_BEST_p10        33.783000
+      KK_S4_p10        34.217000
+Spectral ratios with a 240 min Hann window
+  channel  median_ratio_12_16  peak_ratio_19_40  peak_period_19_40_min
+TBSSI_rad          923.903900       4428.790000              19.320750
+ bitu_ras          182.634500        463.403000              20.480000
+ davo_ra2          109.105000       1269.301000              26.256410
+ mala_ra3           42.468160          8.392095              24.975610
+KMMSI_rad           25.728580         61.089920              26.256410
+ imek_rad            4.923908          2.363317              19.320750
+ kame_rad            3.812476         16.296860              22.755560
+MRTMI_rad            3.236037          5.583905              19.320750
+ pele_rad            0.169906          0.574034              22.755560
+Phase delay at DART 52405
+ depth_m  period_min  longwave_min  waterwave_phase_delay_min  waterwave_group_delay_min  elastic_min  gravity_potential_min  water_compression_min  water_stratification_min  total_phase_min
+    4000          14     95.604700                   0.364590                   1.096820     0.115760               0.036180               0.286990                  0.143410         0.946920
+Displacement multiplier at fixed geometry for a magnitude increase of 0.3, 2.818383
+Peak offshore displacement
+     event                       origin_utc       mb  wet_uplift_mm
+us7000srbe 2026-06-07T23:48:07.276000+00:00 6.100000       7.464327
+us7000src3 2026-06-07T23:49:13.534000+00:00 6.000000       8.582136
+us7000srcg 2026-06-08T00:55:12.546000+00:00 6.500000      10.539463
+Aftershock waves at the three gauges on SD01
+     event gauge     depth_m  offset_km  peak_abs_mm   peak_min
+us7000srbe TBSSI   23.416666   2.343300     3.861164  91.000000
+us7000srbe  davo   14.750000   1.396900     3.212769 101.000000
+us7000srbe  DART 5855.611300   0.453400     0.058407  90.500000
+us7000src3 TBSSI   23.416666   2.343300     1.448740  59.000000
+us7000src3  davo   14.750000   1.396900     2.263985 100.500000
+us7000src3  DART 5855.611300   0.453400     0.024018 120.000000
+us7000srcg TBSSI   23.416666   2.343300     6.855497  85.000000
+us7000srcg  davo   14.750000   1.396900    12.605303 101.500000
+us7000srcg  DART 5855.611300   0.453400     0.161824 119.000000

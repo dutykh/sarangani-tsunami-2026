@@ -1,0 +1,4 @@
+model,insar_vr,insar_max_model_m,insar_max_obs_m,uplift_rms_m,uplift_mean_model_m,uplift_mean_obs_m,pgen_model_ENU_mm,pgen_obs_ENU_mm
+1 USGS v1,0.724,0.52,1.11,1.81,0.26,1.97,-3/122/112,-31/167/70
+2 this study USGS grid,0.982,1.09,1.11,1.37,0.79,1.97,-37/147/79,-31/167/70
+3 this study best geometry,0.965,0.98,1.11,1.39,0.74,1.97,-28/162/71,-31/167/70

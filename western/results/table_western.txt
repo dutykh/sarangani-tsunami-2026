@@ -1,0 +1,64 @@
+Gauge maximum and median in 2 to 30 m depth within 2 km (m)
+Observed maxima (m)
+Kiamba gauge (PHIVOLCS, NCEI position)           1.48
+Kiamba gauge (model point of A.R.)               1.48
+Maasim gauge (PHIVOLCS, NCEI position)           0.48
+Kalamansig gauge (PHIVOLCS, NCEI position)       0.84
+Kalamansig gauge (NAMRIA crest)                  0.59
+The nearest wet cell at Kiamba lies 3.363 km from the NCEI coordinates and 3.009 km from the PHIVOLCS coordinates.
+The last column samples the cell nearest the PHIVOLCS coordinates at Kalamansig.
+
+Gauge cells
+                  Kiamba  Kiamba median  Maasim  Maasim median  Kalamansig  Kalamansig median  PHIVOLCS cell
+model                                                                                                       
+USGS_v1            0.525          0.335   1.083          0.692       0.722              0.471          0.511
+KK_USGSGRID        0.636          0.404   1.691          1.032       1.083              0.714          0.755
+KK_BEST            0.545          0.360   1.250          0.723       0.989              0.615          0.703
+KK_S4              0.512          0.342   1.293          0.632       0.946              0.593          0.689
+two_fault          0.843          0.552   2.002          1.322       1.482              1.013          1.040
+west_extended      0.605          0.480   1.090          0.587       1.193              0.766          0.851
+east_centroid      0.906          0.499   1.707          1.123       1.267              0.813          0.881
+fault_only         0.646          0.419   2.354          1.574       1.035              0.579          0.607
+USGS_v2            0.648          0.354   1.488          0.869       0.855              0.463          0.508
+final_double       0.553          0.401   1.127          0.678       0.572              0.435          0.451
+final_long         0.490          0.299   1.262          0.740       0.646              0.429          0.473
+final_long_north   0.445          0.270   1.166          0.614       0.768              0.498          0.571
+
+Ranges across the eight plotted sources and across all twelve
+                   figure min  figure max  all min  all max
+Kiamba                  0.445       0.648    0.445    0.906
+Kiamba median           0.270       0.404    0.270    0.552
+Maasim                  1.083       1.691    1.083    2.354
+Maasim median           0.614       1.032    0.587    1.574
+Kalamansig              0.572       1.083    0.572    1.482
+Kalamansig median       0.429       0.714    0.429    1.013
+PHIVOLCS cell           0.451       0.755    0.451    1.040
+
+Nearshore maximum within 3 km (m)
+                  Santa Clara  Salaman  Lanzones  Tibpuan  Palimbang  San Roque  Kinodalan  General Santos  Gumasa
+model                                                                                                             
+USGS_v1                 0.900    0.683     0.683    0.587      0.282      0.363      0.413           0.788     NaN
+KK_USGSGRID             1.213    0.998     0.998    0.985      0.338      0.446      0.582           1.012     NaN
+KK_BEST                 1.095    0.842     0.842    0.820      0.239      0.309      0.440           0.842     NaN
+KK_S4                   1.036    0.791     0.791    0.707      0.355      0.436      0.413           0.981     NaN
+two_fault               1.631    1.461     1.461    1.427      0.796      0.989      0.835           1.509     NaN
+west_extended           1.292    1.239     1.239    1.155      0.540      0.634      0.698           0.908     NaN
+east_centroid           1.379    1.482     1.482    1.054      1.019      1.329      0.834           1.113     NaN
+fault_only              1.183    0.854     0.854    0.830      0.688      0.904      0.516           1.582     NaN
+USGS_v2                 0.999    1.060     1.060    0.584      0.530      0.798      0.610           0.933     NaN
+final_double            0.703    0.573     0.573    0.542      0.306      0.408      0.366           0.841     NaN
+final_long              0.790    0.587     0.587    0.581      0.279      0.345      0.375           0.826     NaN
+final_long_north        0.869    0.682     0.682    0.635      0.271      0.347      0.337           0.704     NaN
+reported                1.800    2.500     2.200    1.700      2.400      1.300      1.600           2.500   0.600
+
+Ranges across the eight plotted sources and across all twelve
+                figure min  figure max  all min  all max
+Santa Clara          0.703       1.213    0.703    1.631
+Salaman              0.573       1.060    0.573    1.482
+Lanzones             0.573       1.060    0.573    1.482
+Tibpuan              0.542       0.985    0.542    1.427
+Palimbang            0.239       0.530    0.239    1.019
+San Roque            0.309       0.798    0.309    1.329
+Kinodalan            0.337       0.610    0.337    0.835
+General Santos       0.704       1.012    0.704    1.582
+Gumasa                 NaN         NaN      NaN      NaN

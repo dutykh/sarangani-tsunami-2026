@@ -1,0 +1,34 @@
+code,name,country,lat,lon,sensor,n_samples,dt_min,max_abs_residual_0_6h_m,notes
+AMTSI,"Port of Ampana, Central Sulawesi",IDN,-0.847262,121.600753,bat,940,1.00,0.000,noise 0.000 m; max at 192 min
+AMTSI,"Port of Ampana, Central Sulawesi",IDN,-0.847262,121.600753,rad,940,1.00,0.000,noise 0.000 m; max at 186 min
+BETSI,"Port of Beo, North Sulawesi",IDN,4.230185,126.788043,,0,,,no data
+KMMSI,"Port of Kema Fishing, North Sulawesi",IDN,1.357959,125.076832,bat,933,1.00,0.000,noise 0.000 m; max at 234 min
+KMMSI,"Port of Kema Fishing, North Sulawesi",IDN,1.357959,125.076832,rad,933,1.00,0.233,noise 0.060 m; max at 166 min
+MRTMI,"Port of Bere-Bere, North Maluku",IDN,2.388924,128.666864,bat,935,1.00,0.000,noise 0.000 m; max at 18 min
+MRTMI,"Port of Bere-Bere, North Maluku",IDN,2.388924,128.666864,rad,935,1.00,0.116,noise 0.125 m; max at 109 min
+TBSSI,"Talengen Tourism Pier, North Sulawesi",IDN,3.590355,125.566576,bat,820,1.00,0.000,noise 0.000 m; max at 245 min
+TBSSI,"Talengen Tourism Pier, North Sulawesi",IDN,3.590355,125.566576,rad,820,1.00,0.912,noise 0.024 m; max at 94 min
+bitu,Bitung,IDN,1.438944,125.190431,bat,168,5.00,0.004,noise 0.001 m; max at 268 min
+bitu,Bitung,IDN,1.438944,125.190431,rad,840,1.00,0.193,noise 0.008 m; max at 104 min
+bitu,Bitung,IDN,1.438944,125.190431,ras,840,1.00,0.228,noise 0.010 m; max at 101 min
+davo,Davao_PH,FIL,7.1537,125.6629,bat,168,5.00,0.001,noise 0.002 m; max at 173 min
+davo,Davao_PH,FIL,7.1537,125.6629,ra2,840,1.00,0.696,noise 0.036 m; max at 145 min
+davo,Davao_PH,FIL,7.1537,125.6629,rad,840,1.00,1.163,noise 0.035 m; max at 128 min
+davo,Davao_PH,FIL,7.1537,125.6629,ras,840,1.00,0.693,noise 0.042 m; max at 146 min
+dgum,DART West of Agana,GUM,12.985,132.165,prt,38,15.00,0.029,noise 0.016 m; max at 277 min
+dgum,DART West of Agana,GUM,12.985,132.165,prte,266,1.00,0.062,noise 0.003 m; max at 261 min
+dgum2,DART West of Agana,USA,12.985,132.165,prt,32,15.00,0.007,noise nan m; max at 278 min
+dgum2,DART West of Agana,USA,12.985,132.165,prte,168,1.00,0.035,noise 0.003 m; max at 167 min
+imek,Imekang,PAI,7.537222,134.624993,bat,169,5.00,0.001,noise 0.001 m; max at 73 min
+imek,Imekang,PAI,7.537222,134.624993,rad,845,1.00,0.025,noise 0.013 m; max at 223 min
+kame,Kamesang,PAI,7.495995,134.485261,bat,167,5.00,0.001,noise 0.003 m; max at 303 min
+kame,Kamesang,PAI,7.495995,134.485261,rad,835,1.00,0.018,noise 0.005 m; max at 163 min
+mala,Malakal,PAI,7.3282,134.4502,bat,168,5.00,0.003,noise 0.005 m; max at 183 min
+mala,Malakal,PAI,7.3282,134.4502,prs,840,1.00,0.485,noise 0.035 m; max at 117 min
+mala,Malakal,PAI,7.3282,134.4502,ra2,840,1.00,0.031,noise 0.009 m; max at 143 min
+mala,Malakal,PAI,7.3282,134.4502,ra3,840,1.00,0.032,noise 0.009 m; max at 143 min
+mala,Malakal,PAI,7.3282,134.4502,rad,840,1.00,0.030,noise 0.006 m; max at 143 min
+ms005,"Kudat, Sabah",MLS,6.877886,116.845969,,0,,,no data
+ms006,"Lahad Datu, Sabah",MLS,5.075556,119.0775,,0,,,no data
+pele,Peleliu,PAI,7.049024,134.266476,bat,174,5.00,0.001,noise 0.001 m; max at 268 min
+pele,Peleliu,PAI,7.049024,134.266476,rad,870,1.00,0.009,noise 0.008 m; max at 169 min

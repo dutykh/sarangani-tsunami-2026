@@ -1,0 +1,8 @@
+Station	Place	East (mm)	North (mm)	Up (mm)	Source
+PGEN	General Santos	-35	+160	+55	NAMRIA
+PGEN	General Santos	-29 ± 4	+156 ± 19	+65 ± 9	NGL
+PGEN	General Santos	-31	+167	+70	Earlier KK
+PMAI	Maitum	+58	-13	-26	NAMRIA
+PTCG	Tacurong	+3	+10	+1	NAMRIA
+PDIG	Digos	-10	+9	-4	NAMRIA
+PDAV	Davao	-13	Not given	-21	NAMRIA

@@ -1,0 +1,20 @@
+# Dr. Denys Dutykh (Mathematics Department, Khalifa University of Science and Technology, Abu Dhabi, UAE)
+# Copyright (C) 2026 Denys Dutykh and Amin Rashidi. Distributed under the GNU Lesser General Public
+# License, version 2.1; see LICENSE.
+#
+# The Python of the recorded results (Python 3.14). numpy, scipy, pandas and matplotlib draw the figures
+# and print the tables; obspy reads and processes the regional seismograms; pyrocko and cutde compute
+# elastic seabed and ground displacements; clarabel solves the inversions with bounds; xarray and netCDF4
+# read the grids; pillow assembles the GEBCO tiles; lxml reads the agency pages of the optional downloads.
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+matplotlib==3.11.2
+obspy==1.5.2
+pyrocko==2026.11.20
+cutde==26.3.6
+clarabel==0.11.1
+xarray==2026.12.0
+netCDF4==1.7.5.1.post1
+pillow==13.0.0
+lxml==6.2.1

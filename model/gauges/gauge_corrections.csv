@@ -1,0 +1,23 @@
+gauge,station,change,supplied_lat_deg,supplied_lon_deg,supplied_model_depth_m,corrected_lat_deg,corrected_lon_deg,corrected_model_depth_m,grid,shift_from_supplied_km,node_to_instrument_km,reason
+1,Talengen,moved,3.590278,125.581944,16.3901,3.588888889,125.566666667,0.237,SD03,1.70245,0.16333,"The supplied point lies in 16.39 m of open water 1.71 km from the radar. The IOC position of the radar is land in SD03 (5.25 m above still water). The nearest wet cell, 0.16 km from the radar in 0.237 m of water, is a pond of 26 cells cut off from the bay by ground 2.23 m above still water, so it records almost nothing; it is kept as a control and is not used for the waveform."
+101,Talengen deeper companion,added,3.590278,125.581944,16.3901,3.590277778,125.576388889,6.3518,SD03,0.61649,1.08904,"Nearest cell at least 5 m deep to the IOC position, 1.09 km from the radar in 6.352 m of water and connected to the open bay; the Talengen waveform of the corrected set is read here."
+2,Davao,moved,7.154167,125.665278,50.6458,7.153700000,125.662900000,-12.0,SD05,0.26745,0.06812,"The supplied point lies in 50.65 m of water 0.27 km from the radar, whose depth is about 10 m. The IOC position of the radar is land in SD05 (12.0 m above still water); the gauge is kept there as a dry control, whose record holds only the ground displacement."
+102,Davao wet proxy,added,7.154167,125.665278,50.6458,7.152777778,125.662500000,34.9311,SD05,0.34322,0.11164,"Nearest cell at least 5 m deep to the IOC position, 0.11 km from the radar in 34.93 m of water; the Davao waveform of the corrected set is read here."
+3,Bitung,none,1.4375,125.188889,41.2012,1.437500000,125.188889000,41.2012,SD04,0.0,,As supplied.
+4,Kema,none,1.358333,125.084722,16.5476,1.358333000,125.084722000,16.5476,SD04,0.0,,As supplied.
+5,DART 52405,none,12.99167,132.225,5868.1387,12.991670000,132.225000000,5868.1387,SD01,0.0,,As supplied.
+6,Malakal,none,7.34167,134.425,28.1944,7.341670000,134.425000000,28.1944,SD01,0.0,,As supplied.
+11,Kiamba,none,5.969444,124.591667,18.822,5.969444000,124.591667000,18.822,SD06,0.0,,As supplied.
+12,Kalamansig,none,6.547222,124.045833,16.9892,6.547222000,124.045833000,16.9892,SD06,0.0,,As supplied.
+13,Maasim,none,5.851389,124.990278,19.9929,5.851389000,124.990278000,19.9929,SD06,0.0,,As supplied.
+14,Zamboanga,none,6.89167,122.025,18.5,6.891670000,122.025000000,18.5,SD01,0.0,,As supplied.
+15,Mati,none,6.948611,126.218056,55.7114,6.948611000,126.218056000,55.7114,SD05,0.0,,As supplied.
+16,Glan,none,5.829167,125.2,42.1628,5.829167000,125.200000000,42.1628,SD06,0.0,,As supplied.
+21,Tahuna,none,3.605556,125.494444,17.5165,3.605556000,125.494444000,17.5165,SD03,0.0,,As supplied.
+22,Ulu Siau,moved,2.73,125.41,2.3297,2.729166667,125.412500000,44.9382,SD02,0.29273,,The supplied point lies in only 2.33 m of model water; moved 0.29 km to the nearest cell at least 5 m deep (44.94 m).
+23,Melonguane,none,3.99,126.67,13.6418,3.990000000,126.670000000,13.6418,SD02,0.0,,As supplied.
+24,Paleleh,moved,1.45,121.95,2137.7778,1.045000000,121.954830000,-33.1944,SD01,45.03715,0.77295,"The supplied latitude, 1.45° N as printed in the BMKG bulletin, puts the point 45 km offshore in 2138 m of water. NCEI gives 1.045° N, 121.95483° E, used here; that position is land in SD01 (33.2 m above still water), so the gauge is a dry control, whose record holds only the ground displacement."
+124,Paleleh wet proxy,added,1.45,121.95,2137.7778,1.075000000,121.962500000,7.9444,SD01,41.72125,3.44311,"Nearest cell at least 5 m deep to the corrected Paleleh position, 3.44 km away in 7.94 m of water; the Paleleh level of the corrected set is read here."
+25,Tanjung Sidupa,moved,0.9,123.18,-12.4444,0.925000000,123.162500000,8.3056,SD01,3.39313,,"The supplied point lies on land in the model (12.44 m above still water), so its record holds no water level (zero for the supplied sources); moved 3.39 km to the nearest cell at least 5 m deep (8.31 m)."
+26,Loloda,moved,1.67,127.58,-0.25,1.650000000,127.537500000,6.7778,SD01,5.22111,,"The supplied point lies on land in the model (0.25 m above still water), so its record holds no water level (zero for the supplied sources); moved 5.22 km to the nearest cell at least 5 m deep (6.78 m)."
+27,Ternate,moved,0.81,127.38,-154.5,0.812500000,127.400000000,42.0556,SD01,2.24098,,"The supplied point lies on land in the model (154.5 m above still water), so its record holds no water level (zero for the supplied sources); moved 2.24 km to the nearest cell at least 5 m deep (42.06 m)."

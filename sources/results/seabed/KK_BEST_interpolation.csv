@@ -1,0 +1,3 @@
+source,grid,nodes,inside_nodes,outside_nodes,supplied_max_abs_outside_m,remapped_minus_supplied_rms_m,remapped_minus_supplied_max_abs_m,elastic_minus_supplied_inside_rms_m,elastic_minus_supplied_outside_rms_m,fraction_squared_difference_outside
+KK_BEST,SD01,1442401,176841,1265560,0.0,6.617486899417994e-10,5.9401325858132736e-08,0.0002097365841458488,0.0006478738333479634,0.9855670895549241
+KK_BEST,SD02,1454089,1010041,444048,0.0,2.001369082317086e-09,5.9580946398796186e-08,0.000249796553959501,0.0018715594780692392,0.9610574787032334

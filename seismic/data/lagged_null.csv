@@ -1,0 +1,2 @@
+draws,threshold_percent,reaching_threshold,p05_percent,median_percent,p95_percent,correlation_check_km,positive_cv,stations
+200,8.1,1,1.1,3.2,6.2,12,17,22

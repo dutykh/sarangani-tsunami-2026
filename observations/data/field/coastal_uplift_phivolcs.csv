@@ -1,0 +1,8 @@
+site,municipality,province,lon,lat,uplift_m,basis,notes
+Pangyan,Glan,Sarangani,125.28846,5.69580,2.0,measured,"preliminary; about 200 m of shoreline retreat; raised modern reef platform"
+Burias,Glan,Sarangani,125.27603,5.71567,,satellite,"PhilSA: reef flats newly exposed on Sentinel-2 at tide 0.98 m (10 May) and 0.92 m (9 June); no value"
+Balangonan,Jose Abad Santos,Davao Occidental,125.35436,5.57054,2.5,eyewitness,"corals formerly about 2 m below sea level now exposed; shoreline shift above 200 m; >50 m reef flat"
+Balangonan,Jose Abad Santos,Davao Occidental,125.35436,5.57054,1.1,mark,"former high-tide level measured at about 1.1 m (reference of the measurement not stated)"
+Tucal,Sarangani (Balut Island),Davao Occidental,125.40928,5.42971,2.0,measured,"raised corals more than 200 m wide"
+Tagen,Sarangani (Balut Island),Davao Occidental,125.35402,5.37787,2.5,measured,"exposed area more than 300 m wide"
+Patuco,Sarangani (Sarangani Island),Davao Occidental,125.47196,5.47531,1.0,measured,"shoreline shifted about 11 m seaward"

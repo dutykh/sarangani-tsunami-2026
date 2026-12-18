@@ -1,0 +1,137 @@
+column,site,feature,horizon_min,value_m,time_min
+Two faults,DART,first crest,180,0.00752082018832326,86.3
+AR plane,DART,first crest,180,0.004132420590873375,87.3
+AR north,DART,first crest,180,0.005911006554927624,86.3
+KK USGS,DART,first crest,180,0.008436937957649368,89.3
+Two faults,DART,first trough,180,-0.0036102827027607756,99.3
+AR plane,DART,first trough,180,-0.004501755181887471,103.3
+AR north,DART,first trough,180,-0.0027414841140232116,98.3
+KK USGS,DART,first trough,180,-0.006655099035549868,96.3
+Two faults,"Talengen, 16.39 m",at observed early crest,180,0.046195838976024195,34.3
+AR plane,"Talengen, 16.39 m",at observed early crest,180,0.007386511286348767,34.3
+AR north,"Talengen, 16.39 m",at observed early crest,180,0.12786081325889287,34.3
+KK USGS,"Talengen, 16.39 m",at observed early crest,180,0.19585668008642365,34.3
+Two faults,"Talengen, 6.35 m",at observed early crest,180,0.05705862401488439,34.3
+AR plane,"Talengen, 6.35 m",at observed early crest,180,0.13418955427942045,34.3
+AR north,"Talengen, 6.35 m",at observed early crest,180,0.11181247607854138,34.3
+Two faults,"Talengen, 16.39 m",at observed late trough,180,-0.3304810269506736,94.3
+AR plane,"Talengen, 16.39 m",at observed late trough,180,-0.03546542781871091,94.3
+AR north,"Talengen, 16.39 m",at observed late trough,180,-0.13770752613277087,94.3
+KK USGS,"Talengen, 16.39 m",at observed late trough,180,-0.40721077727907806,94.3
+Two faults,"Talengen, 6.35 m",at observed late trough,180,-0.3977048783626916,94.3
+AR plane,"Talengen, 6.35 m",at observed late trough,180,-0.2596623036641113,94.3
+AR north,"Talengen, 6.35 m",at observed late trough,180,-0.23970103663500775,94.3
+Two faults,"Talengen, 16.39 m",at observed late crest,180,0.17281906556969978,100.3
+AR plane,"Talengen, 16.39 m",at observed late crest,180,0.24037402881913103,100.3
+AR north,"Talengen, 16.39 m",at observed late crest,180,0.09443708800521136,100.3
+KK USGS,"Talengen, 16.39 m",at observed late crest,180,0.09699343689869618,100.3
+Two faults,"Talengen, 6.35 m",at observed late crest,180,0.2818189878223186,100.3
+AR plane,"Talengen, 6.35 m",at observed late crest,180,0.44527639437652766,100.3
+AR north,"Talengen, 6.35 m",at observed late crest,180,0.10554320349267401,100.3
+Two faults,"Talengen, 16.39 m",early crest,180,0.09313610747532995,30.3
+AR plane,"Talengen, 16.39 m",early crest,180,0.09328535516486886,29.3
+AR north,"Talengen, 16.39 m",early crest,180,0.12786081325889287,34.3
+KK USGS,"Talengen, 16.39 m",early crest,180,0.19585668008642365,34.3
+Two faults,"Talengen, 6.35 m",early crest,180,0.10424666014202398,30.3
+AR plane,"Talengen, 6.35 m",early crest,180,0.13418955427942045,34.3
+AR north,"Talengen, 6.35 m",early crest,180,0.15513839859431716,35.3
+Two faults,"Talengen, 16.39 m",late trough lobe,180,-0.3304810269506736,94.3
+AR plane,"Talengen, 16.39 m",late trough lobe,180,-0.5252045058347764,88.3
+AR north,"Talengen, 16.39 m",late trough lobe,180,-0.13900885557858697,93.3
+KK USGS,"Talengen, 16.39 m",late trough lobe,180,-0.40721077727907806,94.3
+Two faults,"Talengen, 6.35 m",late trough lobe,180,-0.4322327790246597,95.3
+AR plane,"Talengen, 6.35 m",late trough lobe,180,-1.1530799443358297,88.3
+AR north,"Talengen, 6.35 m",late trough lobe,180,-0.23970103663500775,94.3
+Two faults,"Talengen, 16.39 m",late crest lobe,180,0.17281906556969978,100.3
+AR plane,"Talengen, 16.39 m",late crest lobe,180,0.24037402881913103,100.3
+AR north,"Talengen, 16.39 m",late crest lobe,180,0.11659413737493325,101.3
+KK USGS,"Talengen, 16.39 m",late crest lobe,180,0.1945442207754414,98.3
+Two faults,"Talengen, 6.35 m",late crest lobe,180,0.2818189878223186,100.3
+AR plane,"Talengen, 6.35 m",late crest lobe,180,0.44527639437652766,100.3
+AR north,"Talengen, 6.35 m",late crest lobe,180,0.15118751646357564,99.3
+Two faults,"Davao, 50.65 m",first drawdown window,180,-0.040489888704933655,29.3
+AR plane,"Davao, 50.65 m",first drawdown window,180,-0.02056939860830514,29.3
+AR north,"Davao, 50.65 m",first drawdown window,180,-0.021203614680328216,29.3
+KK USGS,"Davao, 50.65 m",first drawdown window,180,-0.07861227395194594,30.3
+Two faults,"Davao, 34.93 m",first drawdown window,180,-0.040872937266520804,29.3
+AR plane,"Davao, 34.93 m",first drawdown window,180,-0.020646593440816426,29.3
+AR north,"Davao, 34.93 m",first drawdown window,180,-0.02133118346352971,29.3
+Two faults,"Davao, 50.65 m",first signed lobe,180,0.2703274939014317,40.3
+AR plane,"Davao, 50.65 m",first signed lobe,180,0.14993959891265526,39.3
+AR north,"Davao, 50.65 m",first signed lobe,180,0.15585895449589185,39.3
+KK USGS,"Davao, 50.65 m",first signed lobe,180,-0.07861227395194594,30.3
+Two faults,"Davao, 34.93 m",first signed lobe,180,0.2643517022876972,40.3
+AR plane,"Davao, 34.93 m",first signed lobe,180,0.14910798800652547,40.3
+AR north,"Davao, 34.93 m",first signed lobe,180,0.15144083876001843,39.3
+Two faults,"Davao, 50.65 m",following opposite lobe,180,-0.3569864900126722,52.3
+AR plane,"Davao, 50.65 m",following opposite lobe,180,-0.23247966769771236,50.3
+AR north,"Davao, 50.65 m",following opposite lobe,180,-0.27371460732977865,50.3
+KK USGS,"Davao, 50.65 m",following opposite lobe,180,0.3681920843931836,41.3
+Two faults,"Davao, 34.93 m",following opposite lobe,180,-0.3678760216430991,52.3
+AR plane,"Davao, 34.93 m",following opposite lobe,180,-0.23759075967988466,50.3
+AR north,"Davao, 34.93 m",following opposite lobe,180,-0.28181499835858953,50.3
+Two faults,"Davao, 50.65 m",late packet crest,240,0.5210203322861343,180.3
+AR plane,"Davao, 50.65 m",late packet crest,240,0.36748239620837353,178.3
+AR north,"Davao, 50.65 m",late packet crest,240,0.3812853627942734,178.3
+KK USGS,"Davao, 50.65 m",late packet crest,240,0.6205214834309426,178.3
+Two faults,"Davao, 34.93 m",late packet crest,240,0.5490863398022657,179.3
+AR plane,"Davao, 34.93 m",late packet crest,240,0.37847377053789943,180.3
+AR north,"Davao, 34.93 m",late packet crest,240,0.4031404269669979,179.3
+Two faults,"Davao, 50.65 m",at observed late crest,240,-0.12516271137932283,187.3
+AR plane,"Davao, 50.65 m",at observed late crest,240,-0.0977720905573535,187.3
+AR north,"Davao, 50.65 m",at observed late crest,240,-0.18871487316233493,187.3
+KK USGS,"Davao, 50.65 m",at observed late crest,240,-0.22807884050440397,187.3
+Two faults,"Davao, 34.93 m",at observed late crest,240,-0.11889046917388656,187.3
+AR plane,"Davao, 34.93 m",at observed late crest,240,-0.11400247827802779,187.3
+AR north,"Davao, 34.93 m",at observed late crest,240,-0.20423031623578378,187.3
+Two faults,"Davao, 50.65 m",late packet trough,240,-0.3865353172708144,141.3
+AR plane,"Davao, 50.65 m",late packet trough,240,-0.19307532941913907,162.3
+AR north,"Davao, 50.65 m",late packet trough,240,-0.2902953905999998,141.3
+KK USGS,"Davao, 50.65 m",late packet trough,240,-0.4652154134961929,142.3
+Two faults,"Davao, 34.93 m",late packet trough,240,-0.41308693181316114,162.3
+AR plane,"Davao, 34.93 m",late packet trough,240,-0.21510459429775103,189.3
+AR north,"Davao, 34.93 m",late packet trough,240,-0.2944718299916121,142.3
+Two faults,Bitung,first signed lobe,180,0.048731396512179975,54.3
+AR plane,Bitung,first signed lobe,180,0.056613708522102985,58.3
+AR north,Bitung,first signed lobe,180,0.05315407035432313,60.3
+KK USGS,Bitung,first signed lobe,180,0.10873980262811203,59.3
+Two faults,Bitung,following opposite lobe,180,-0.06356878461173278,67.3
+AR plane,Bitung,following opposite lobe,180,-0.06260337948887285,67.3
+AR north,Bitung,following opposite lobe,180,-0.05857140277129749,69.3
+KK USGS,Bitung,following opposite lobe,180,-0.13738097967782645,70.3
+Two faults,Bitung,late packet crest,180,0.2747654103099622,99.3
+AR plane,Bitung,late packet crest,180,0.17985440248993634,97.3
+AR north,Bitung,late packet crest,180,0.19825914826100832,100.3
+KK USGS,Bitung,late packet crest,180,0.35240471332435674,99.3
+Two faults,Bitung,late packet trough,180,-0.3000470524167894,112.3
+AR plane,Bitung,late packet trough,180,-0.12208023873554621,107.3
+AR north,Bitung,late packet trough,180,-0.12565749860238898,114.3
+KK USGS,Bitung,late packet trough,180,-0.26690390425144256,114.3
+Two faults,Bitung,at observed late crest,180,0.2368905253372249,101.3
+AR plane,Bitung,at observed late crest,180,0.0523573873098797,101.3
+AR north,Bitung,at observed late crest,180,0.18658211853397796,101.3
+KK USGS,Bitung,at observed late crest,180,0.30826837834089105,101.3
+Two faults,Bitung,at observed late trough,180,-0.3000470524167894,112.3
+AR plane,Bitung,at observed late trough,180,-0.039852352268227934,112.3
+AR north,Bitung,at observed late trough,180,-0.09886016919274707,112.3
+KK USGS,Bitung,at observed late trough,180,-0.22870524146105015,112.3
+Observed,DART,first crest,180,0.009130895098585098,91.3
+Observed,DART,first trough,180,-0.00845640213980101,97.3
+Observed,Talengen,at observed early crest,180,0.24535774587975645,34.3
+Observed,Talengen,at observed late trough,180,-0.943880474165986,94.3
+Observed,Talengen,at observed late crest,180,0.5885655403494614,100.3
+Observed,Talengen,early crest,180,0.24535774587975645,34.3
+Observed,Talengen,late trough lobe,180,-0.943880474165986,94.3
+Observed,Talengen,late crest lobe,180,0.5885655403494614,100.3
+Observed,Davao,first drawdown window,180,-0.07137951614943949,36.3
+Observed,Davao,first signed lobe,180,-0.07137951614943949,36.3
+Observed,Davao,following opposite lobe,180,0.2988226147267543,47.3
+Observed,Davao,late packet crest,240,0.6293174505280135,187.3
+Observed,Davao,at observed late crest,240,0.6293174505280135,187.3
+Observed,Davao,late packet trough,240,-0.7028081023714932,145.3
+Observed,Bitung,first signed lobe,180,0.0877144484206589,58.3
+Observed,Bitung,following opposite lobe,180,-0.11309897690512472,69.3
+Observed,Bitung,late packet crest,180,0.23192388799060915,101.3
+Observed,Bitung,late packet trough,180,-0.19024560019145298,112.3
+Observed,Bitung,at observed late crest,180,0.23192388799060915,101.3
+Observed,Bitung,at observed late trough,180,-0.19024560019145298,112.3

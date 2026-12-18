@@ -1,0 +1,12 @@
+agency,station,lon,lat,crest_m,trough_m,time_utc,time_kind
+NAMRIA,Pagadian,123.447,7.826,0.762,-0.584,2026-06-08T00:38,crest
+NAMRIA,Davao,125.6629,7.1537,0.665,-1.220,2026-06-08T02:45,crest
+NAMRIA,Kalamansig,124.05,6.55,0.590,-0.570,2026-06-08T00:30,crest
+NAMRIA,Tawi-Tawi,119.95,5.03,0.162,-0.313,2026-06-08T01:30,crest
+NAMRIA,Zamboanga,122.07,6.90,0.113,-0.188,2026-06-08T00:40,crest
+PHIVOLCS,Kiamba,124.625,5.985,1.48,,2026-06-07T23:44,first arrival
+PHIVOLCS,Maasim,124.965,5.859,0.48,,2026-06-07T23:42,first arrival
+PHIVOLCS,Kalamansig,124.044,6.552,0.84,,2026-06-07T23:59,first arrival
+PHIVOLCS,Zamboanga,122.074,6.910,0.25,,2026-06-08T00:32,first arrival
+PHIVOLCS,Mati,126.216,6.953,0.21,,2026-06-08T00:19,first arrival
+PHIVOLCS,Tandag,126.200,9.083,0.09,,2026-06-08T00:45,first arrival

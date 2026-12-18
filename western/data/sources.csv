@@ -1,0 +1,13 @@
+directory,source,duration_s
+USGS_v1,USGS v1,14400
+KK_USGSGRID,KK on USGS plane,14400
+KK_BEST,KK best plane,14400
+KK_S4,KK all data,14400
+two_fault,two faults (geodesy),28800
+west_extended,west extended,14400
+east_centroid,east centroid,14400
+fault_only,joint (land and tsunami),14400
+USGS_v2,USGS v2,14400
+final_double,"two faults, land and sea",14400
+final_long,"A.R.'s plane, land, sea and regional",14400
+final_long_north,"A.R.'s plane, north only",14400

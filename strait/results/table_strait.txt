@@ -1,0 +1,50 @@
+Mean of four pixel elevations compared with the unit grid (sign reversed)
+Grid       Equal within 1 cm       Maximum difference (m)    Pixels     Nodes
+GEBCO 2025    2 of 184 (  1.1%)                30.500             open       open
+GEBCO 2026  184 of 184 (100.0%)                 0.000             closed     closed
+
+Channel pixels (positions in degrees, elevation positive upwards)
+Latitude  Longitude     2025 (m)   2026 (m)
+ 7.10625  125.66042         -2         -2
+ 7.11042  125.65625        -17         +4
+ 7.11042  125.66042        -25         +2
+ 7.11459  125.66042        -37         +4
+ 7.11459  125.66459        -24         +2
+ 7.11875  125.66042        -26         +7
+ 7.11875  125.66459        -19         +3
+
+Survey stations in July 2019 (depth positive downwards)
+Station    Latitude    Longitude     Depth (m)
+DVO 01     7.10973    125.65710        37.4
+DVO 05     7.10916    125.65980        43.0
+DVO 13     7.10888    125.66290        13.4
+Median of 15 soundings 20.0 m, SD02 50.83 m, SD05 59.61 m.
+The replacement changes 304 grid nodes and wets 42 formerly dry nodes.
+
+Davao observations
+The 38 tidal offsets have mean +0.3996 min, median +0.5602 min and sample standard deviation 3.3553 min.
+The rise is +0.29882 m at 47.3 min. The gap spans 48.3 to 52.3 min.
+
+Two-fault source at the unit-grid gauge request
+Raw crest and comparison on measured minutes 23 to 65, with an 80 min filter horizon
+Case           Crest (min)   Misfit ratio   Correlation   Best delay (min)
+frozen             54.658         1.5471        0.2084            -7
+opening            43.417         0.7584        0.8284            +4
+half_open          45.383         0.2799        0.9444            +1
+outer              40.567         2.0225        0.2345            +7
+outer04            40.567         2.0225        0.2345            +7
+nonlinear          40.553         2.0227        0.2333            +7
+double_402         40.413         2.2677        0.0392            +8
+The full depth substitution advances the crest by 14.09 min and the strait alone by 11.24 min.
+
+Best six-grid delays at the bay gauge on minutes 23 to 80
+USGS_v2        +4 min
+double         +8 min
+KK_USGSGRID   +10 min
+long          +11 min
+long_north    +11 min
+
+USGS v2 first 2 cm crossing at the unit-grid gauge request
+COMCOT        45.150 min
+v2_unit       44.717 min
+USGS_v2_402   35.220 min

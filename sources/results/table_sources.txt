@@ -1,0 +1,15 @@
+Source                  Data                                 Fault (°)                          South edge (°N)  Windows              M₀ (10²⁰ N m)  South (%)
+USGS v1                 Teleseismic                          161/45                             5.12             USGS                 5.99           0
+USGS v2                 Teleseismic                          357/51                             5.06             USGS                 5.94           0
+KK, USGS plane          Tele, GNSS, radar, uplift            161/45                             5.12             KK                   7.51           0
+KK, best plane          Tele, GNSS, radar, uplift            181/40                             5.01             12 × 3 s             7.97           0
+KK, all data            Tele, GNSS, radar, uplift, regional  181/40                             5.01             8 × 4 s              8.15           0
+R1                      Regional waves                       181/40                             4.51             4 × 6 s              8.38           11.5
+R2                      Regional waves                       181/40                             4.51             4 × 6 s              9.13           11.3
+Extended, tele + land   Tele, GNSS, radar, uplift            181/40                             4.51             4 × 6 s              8.04           9.3
+Extended, all data      Tele, GNSS, radar, uplift, regional  181/40                             4.51             4 × 6 s              8.39           10.7
+Two faults, land        Radar scenes 6–7, GNSS               161/45/77 + 330/60/90              4.43             Static               6.12           0.7
+Two faults, joint       Land + 6 tsunami gauges              161/45/77 + 330/60/90              4.42             Static               12.10          2.8
+Two faults, bent        Land + 6 tsunami gauges              161/45/77 + 350/60/90 + 330/60/90  4.35             Static               12.18          4.1
+Continued plane, joint  Land + tsunami + regional            181/40/90                          4.51             Static (reg. fixed)  6.76           18.5
+Continued plane, north  Land + tsunami + regional            181/40/90                          north of 5       Static (reg. fixed)  5.43           0

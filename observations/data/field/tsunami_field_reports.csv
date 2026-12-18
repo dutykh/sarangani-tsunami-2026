@@ -1,0 +1,25 @@
+site,lat_approx,lon_approx,value_m,type,arrival_min,source
+Kiamba,5.99,124.62,1.48,sea-level max (instrumental?),,PHIVOLCS via Malaiba 2026
+Kalamansig,6.55,124.05,0.84,sea-level max (instrumental?),,PHIVOLCS via Malaiba 2026
+Maasim,5.86,124.99,0.48,sea-level max (instrumental?),,PHIVOLCS via Malaiba 2026
+Zamboanga,6.90,122.07,0.25,sea-level max,,PHIVOLCS via Malaiba 2026
+Mati,6.95,126.22,0.21,sea-level max,,PHIVOLCS via Malaiba 2026
+Tandag,9.08,126.20,0.09,sea-level max,,PHIVOLCS via Malaiba 2026
+Kalamansig Sta. Clara (Purok Mauswagon),6.55,124.05,1.8,run-up (inundation 163 m; wave height 1.94 m),,PHIVOLCS 12 Jun 2026
+Kalamansig Bantogon,6.55,124.05,1.4,wave height,,PHIVOLCS 12 Jun 2026
+Gumasa (Glan),5.8,125.3,0.6,eyewitness,18,Malaiba 2026
+Cabug,,,0.15,eyewitness,3,Malaiba 2026
+Balut Island Port,5.40,125.37,0.15,eyewitness,1,Malaiba 2026
+Calumpang (GenSan),6.08,125.15,2.4,measured from low-tide marker,5,Malaiba 2026
+Salaman Lebak (GEER/PHIVOLCS QRT),6.6077,124.0543,2.5,run-up (inundation 18 m),~4 (after drawdown),GEER 2026 fig 4-42
+Lanzones 2 Salaman Lebak,6.61,124.05,2.2,run-up (inundation 15.3 m),20-25,GEER 2026 fig 4-42
+Kinodalan Lebak,6.6571,124.0413,1.6,run-up (inundation 16 m),,GEER 2026 fig 4-43
+Tibpuan Lebak,6.63,124.05,1.7,run-up (inundation 14 m),,GEER 2026 fig 4-44
+Sta. Clara Kalamansig (GEER coords),6.5395,124.0595,1.8,run-up (inundation 163 m; wave 1.94 m),,GEER 2026 fig 4-41
+Palimbang,6.21,124.19,2.4,run-up,,GEER 2026 fig 4-45 (coords approximate)
+San Roque Palimbang,6.21,124.19,1.3,run-up (inundation ~9 m),,GEER 2026 fig 4-45 (coords approximate)
+Bomba Pagadian,7.8103,123.4261,1.2,wave height (run-up 0.7; inundation 10.3 m),~40 (recession),GEER 2026 fig 4-40
+Kalanganan II Cotabato City,7.2006,124.1635,1.0,run-up (inundation 8.4 m),~5 (sea level change),GEER 2026 fig 4-47
+General Santos City,6.1,125.17,2.5,wave height (inundation 18 m; PHIVOLCS pers. comm.),,GEER 2026 sec 4.4
+Mabila Balut Island,5.38,125.40,,boulder 1.2x0.7x2.5 m moved 30 m,,GEER 2026 fig 4-46
+Talengen (GEER),3.59,125.57,1.5,tide gauge max (ADRC),,GEER 2026 sec 4.4

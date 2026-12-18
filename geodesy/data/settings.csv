@@ -1,0 +1,6 @@
+model,smooth,tsunami,regional,dart,ceiling_1e20_Nm,speed_km_s,propagation,gain
+pair,0.05,0,0,1,6.12,0,land,
+layered,0.05,0,0,1,6.12,0,land,
+double,0.8,4,0,0.125,0,0,final,1.70592052703
+bend,0.8,4,0,0.125,0,0,final,1.76009594857
+long,0.8,1,32,0.125,0,2.5,final,0

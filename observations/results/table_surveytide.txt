@@ -1,0 +1,7 @@
+Town	Earthquake (m)	Lowest (m)	Highest (m)	Possible error (m)
+Glan	+0.134	-1.117	+1.263	-1.129 to +1.251
+General Santos	+0.131	-1.110	+1.258	-1.127 to +1.241
+Sarangani	+0.133	-1.169	+1.198	-1.065 to +1.302
+Jose Abad Santos	+0.108	-1.153	+1.087	-0.979 to +1.261
+Kiamba	+0.140	-1.108	+1.272	-1.132 to +1.248
+Maasim	+0.135	-1.112	+1.260	-1.125 to +1.247

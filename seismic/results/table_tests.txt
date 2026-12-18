@@ -1,0 +1,120 @@
+Regional seismic waveforms and exact-operator null tests
+The 11 stations span 173 to 1605 km and the passband spans 40 to 167 s.
+Fit                 Patches Windows    Mw      South (%)   Full VR   Thinned VR  Peak (m)
+R1                     345      4    7.8708      11.21    0.6911     0.7253       2.8
+R2                     345      4    7.9009      11.48    0.7076     0.7622       4.7
+R1                     240      4    7.8471       0.00    0.6747     0.7050       2.8
+R2                     240      4    7.8976       0.00    0.7093     0.7590      10.4
+R1 refitted lags       240      4    7.8437       0.00    0.6735     0.7041       2.8
+R1 refitted lags       240      8    7.9053       0.00    0.7135     0.7335       3.1
+R1 refitted lags       345      8    7.9207      12.52    0.7163     0.7385       2.7
+The primary northern and 12% reverse truths have Mw 7.847 and 7.884.
+The following intervals give the median and 5th to 95th percentiles of noisy draws.
+The probability P counts draws that reach or exceed the indicated fit.
+SE is the binomial standard error of that fraction.
+
+R1 with R1 northern truth, observed 11.21%, noiseless null 4.92%
+Null (%) 9.12 (5.28 to 13.49), P 207/1000 = 0.2070, SE 0.0128
+Reverse (%) 16.27 (12.67 to 20.18), P 991/1000 = 0.9910, SE 0.0030
+VR gain, observed +0.0164, null +0.0037 (+0.0012 to +0.0083), P 0/1000, resolution 0.0010
+
+R2 with R1 northern truth, observed 11.48%, noiseless null 0.16%
+Null (%) 10.00 (6.25 to 14.31), P 291/1000 = 0.2910, SE 0.0144
+Reverse (%) 17.07 (13.32 to 21.27), P 997/1000 = 0.9970, SE 0.0017
+VR gain, observed +0.0032, null +0.0010 (-0.0042 to +0.0073), P 255/1000 = 0.2550, SE 0.0138
+
+R2_fixed with R1 northern truth, observed 11.48%, noiseless null 2.02%
+Null (%) 10.40 (5.62 to 15.99), P 363/1000 = 0.3630, SE 0.0152
+Reverse (%) 16.08 (10.80 to 22.04), P 922/1000 = 0.9220, SE 0.0085
+VR gain, observed +0.0032, null +0.0014 (-0.0008 to +0.0056), P 204/1000 = 0.2040, SE 0.0127
+
+R1 with R2 northern truth, observed 11.21%, noiseless null 9.21%
+Null (%) 11.33 (7.98 to 15.36), P 266/500 = 0.5320, SE 0.0223
+Reverse (%) 19.82 (16.67 to 23.18), P 500/500 = 1.0000, SE 0.0000
+VR gain, observed +0.0164, null +0.0112 (+0.0057 to +0.0200), P 75/500 = 0.1500, SE 0.0160
+
+R2 with R2 northern truth, observed 11.48%, noiseless null 0.30%
+Null (%) 12.47 (8.59 to 16.74), P 338/500 = 0.6760, SE 0.0209
+Reverse (%) 20.31 (16.91 to 23.93), P 500/500 = 1.0000, SE 0.0000
+VR gain, observed +0.0032, null +0.0040 (-0.0030 to +0.0138), P 289/500 = 0.5780, SE 0.0221
+
+R2_fixed with R2 northern truth, observed 11.48%, noiseless null 5.65%
+Null (%) 9.94 (5.54 to 15.61), P 161/500 = 0.3220, SE 0.0209
+Reverse (%) 17.32 (12.75 to 22.56), P 489/500 = 0.9780, SE 0.0066
+VR gain, observed +0.0032, null +0.0011 (-0.0012 to +0.0059), P 91/500 = 0.1820, SE 0.0173
+
+Calibration with 300 noisy draws at each true share
+True (%)   Recovered R1 (%)             Recovered R2 (%)
+       0   9.21 (5.16 to 13.30)         9.86 (6.27 to 13.99)
+       3   10.40 (7.02 to 15.00)        11.68 (8.13 to 15.63)
+       6   12.39 (8.51 to 16.58)        13.21 (9.55 to 17.99)
+       9   14.24 (10.76 to 18.45)       15.09 (11.26 to 19.63)
+      12   16.21 (12.64 to 20.44)       16.81 (13.32 to 21.47)
+R1, 300 each, linear interpolation gives median match 4.21%, central 90% range 0.00 to 9.71% on the tested interval.
+R1, all 1000 at 0 and 12%, linear interpolation gives median match 4.21%, central 90% range 0.00 to 9.70% on the tested interval.
+R2, 300 each, linear interpolation gives median match 2.66%, central 90% range 0.00 to 9.32% on the tested interval.
+R2, all 1000 at 0 and 12%, linear interpolation gives median match 2.63%, central 90% range 0.00 to 9.32% on the tested interval.
+
+Regional prediction with a station left out, pooled VR
+r1         extended 0.6200, north 0.6156, gain +0.0044
+r2fixed    extended 0.6174, north 0.6257, gain -0.0083
+r2abic     extended 0.6163, north 0.6116, gain +0.0047
+R1 last openings at 50 s north and 64 s south, 94% of window moment at or after 50 s is southern.
+R2 last openings at 50 s north and 64 s south, 93% of window moment at or after 50 s is southern.
+Refitting lags on each eight-window plane gives a gain of +0.0028.
+
+Teleseismic late energy, time windows and moment bounds
+The P-only fits use no moment penalty. Joint fits use weight 0.3.
+
+teleseismic_4_windows, 25 stations, smoothing 0.03, Mw 7.81, observed 17.30%
+Null (%) 10.11 (5.35 to 15.31), noiseless 2.74%, P against this fit 9/1000 = 0.0090, SE 0.0030
+Reverse (%) 15.14 (10.60 to 20.10)
+P VR 0.558, gain, observed +0.0191, null +0.0040 (+0.0013 to +0.0093), P 0/1000, resolution 0.0010
+
+teleseismic_8_windows, 25 stations, smoothing 0.03, Mw 7.88, observed 19.08%
+Null (%) 15.19 (10.51 to 20.56), noiseless 7.21%, P against this fit 33/300 = 0.1100, SE 0.0181
+Reverse (%) 17.49 (12.28 to 23.29)
+P VR 0.575, gain, observed +0.0135, null +0.0055 (+0.0023 to +0.0106), P 1/300 = 0.0033, SE 0.0033
+
+teleseismic_geodetic_4_windows, 22 stations, smoothing 0.01, Mw 7.86, observed 9.55%
+Null (%) 3.47 (0.97 to 6.98), noiseless 0.28%, P against this fit 2/500 = 0.0040, SE 0.0028
+Reverse (%) 8.50 (4.74 to 12.53)
+Lagged baseline 8.12%, slip correlation 0.987, P against baseline 9/500 = 0.0180, SE 0.0059
+P VR 0.592, gain, observed +0.0235, null +0.0025 (+0.0005 to +0.0067), P 0/500, resolution 0.0020
+
+teleseismic_geodetic_8_windows, 22 stations, smoothing 0.01, Mw 7.87, observed 7.30%
+Null (%) 4.98 (2.30 to 8.60), noiseless 1.29%, P against this fit 48/300 = 0.1600, SE 0.0212
+Reverse (%) 6.85 (3.17 to 11.56)
+P VR 0.606, gain, observed +0.0087, null +0.0036 (+0.0012 to +0.0084), P 13/300 = 0.0433, SE 0.0118
+
+all_data_4_windows, 22 stations, smoothing 0.01, Mw 7.87, observed 10.41%
+Null (%) 4.16 (1.82 to 7.10), noiseless 0.53%, P against this fit 0/500, resolution 0.0020
+Reverse (%) 10.98 (8.52 to 13.45)
+Lagged baseline 9.72%, slip correlation 0.980, P against baseline 0/500, resolution 0.0020
+P VR 0.590, gain, observed +0.0292, null +0.0023 (+0.0005 to +0.0063), P 0/500, resolution 0.0020
+Regional VR 0.607, gain, observed +0.0129, null +0.0017 (-0.0001 to +0.0049), P 0/500, resolution 0.0020
+
+all_data_8_windows, 22 stations, smoothing 0.01, Mw 7.88, observed 9.24%
+Null (%) 6.62 (3.92 to 9.86), noiseless 2.88%, P against this fit 24/300 = 0.0800, SE 0.0157
+Reverse (%) 12.39 (8.85 to 15.82)
+P VR 0.601, gain, observed +0.0059, null +0.0032 (+0.0011 to +0.0073), P 29/300 = 0.0967, SE 0.0171
+Regional VR 0.587, gain, observed +0.0066, null +0.0026 (+0.0005 to +0.0066), P 15/300 = 0.0500, SE 0.0126
+
+teleseismic_4_windows_22, 22 stations, smoothing 0.03, Mw 7.85, observed 16.18%
+Null (%) 10.03 (5.57 to 14.67), noiseless 2.87%, P against this fit 13/500 = 0.0260, SE 0.0071
+Reverse (%) 15.52 (10.29 to 21.06)
+P VR 0.603, gain, observed +0.0224, null +0.0045 (+0.0014 to +0.0095), P 0/500, resolution 0.0020
+
+teleseismic_4_windows_smooth, 25 stations, smoothing 0.3, Mw 7.80, observed 9.65%
+Null (%) 8.13 (4.30 to 12.95), noiseless 4.25%, P against this fit 97/300 = 0.3233, SE 0.0270
+Reverse (%) 12.45 (8.41 to 16.27)
+P VR 0.467, gain, observed +0.0111, null +0.0003 (-0.0020 to +0.0050), P 0/300, resolution 0.0033
+
+Lagged P plus land, aggregate results reported in the paper
+Null (%) 3.2 (1.1 to 6.2), 1/200 reaching 8.1%, unchanged with 12 km radar correlation.
+Positive held-out gains at 17 of 22 stations.
+In-sample gains MIDW +0.09, MA2 +0.05, TARA +0.05, PET +0.04, LVZ -0.06
+The Global CMT reference is Mw 7.79 (6.11 × 10^20 N m).
+default Mw 7.85, 8.1% south, P VR 0.616, radar VR 0.972
+moment_constrained Mw 7.76, 1.8% south, P VR 0.567, radar VR 0.959
+The PGEN fit was reported unchanged.

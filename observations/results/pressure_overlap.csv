@@ -1,0 +1,9 @@
+station,code,sensor,ndbc_valid_min,common_min,identical_min,max_abs_difference_m
+52405,dgum,prt,360,5,1,0.001
+52405,dgum,prte,360,266,266,0
+52405,dgum2,prt,360,0,0,
+52405,dgum2,prte,360,168,24,0.0002
+21420,dryu,prt,360,5,2,0.002
+21420,dryu,prte,360,254,254,0
+21420,dryu2,prt,360,0,0,
+21420,dryu2,prte,360,184,28,0.0002

@@ -1,0 +1,11 @@
+Land source, relative RMS error (%)
+Station    12 km     6 km   Reciprocal    Reciprocal 12 km   Reciprocal 12 km scaled
+DART       10.67    10.62        12.79               6.72                      2.12
+Talengen   27.55    19.41        16.58              14.18                      3.37
+Malakal    21.73    17.64        33.87              19.03                      2.42
+
+Talengen troughs from 88 to 99 min and transfer between sources
+Source   Outer (m)   Harbour (m)   Factor   Relative RMS with the other filter (%)
+v2        -0.0796     -0.5482      6.887     97.309
+kk        -0.2150     -0.7794      3.625     92.389
+The USGS v2 ratio on the nested grids alone is 2.671 (-0.5482 m versus -0.2052 m).

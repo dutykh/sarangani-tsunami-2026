@@ -1,0 +1,8 @@
+Extended-plane models from subfault slips to the nearest millimetre
+Moments in units of 10^20 N m, southern shares in percent
+Model          Two layers and centres           Integrated layers and areas
+                 M0       Mw     South                 M0     South
+R1             8.056     7.87     11.21                8.38      11.5
+R2             8.941     7.90     11.48                9.13      11.3
+P + land       7.603     7.85      8.12                8.04       9.3
+All data       7.996     7.87      9.72                8.39      10.7

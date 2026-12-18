@@ -1,0 +1,20 @@
+Gauge            Point (°N, °E)       Depth (m)      Correction
+Talengen         3.5903, 125.5819     16.39          Pier dry, pond sill 2.2 m, companion in 6.35 m (1.09 km from pier)
+Davao            7.1542, 125.6653     50.65          Radar in about 10 m, site 12.0 m above sea, companion in 34.93 m (112 m away)
+Bitung           1.4375, 125.1889     41.20          None
+Kema             1.3583, 125.0847     16.55          None
+DART 52405       12.9917, 132.2250    5868.14        None
+Malakal          7.3417, 134.4250     28.19          None
+Kiamba           5.9694, 124.5917     18.82          None
+Kalamansig       6.5472, 124.0458     16.99          None
+Maasim           5.8514, 124.9903     19.99          None
+Zamboanga        6.8917, 122.0250     18.50          None
+Mati             6.9486, 126.2181     55.71          None
+Glan             5.8292, 125.2000     42.16          None (reference point without instrument)
+Tahuna           3.6056, 125.4944     17.52          None
+Ulu Siau         2.7300, 125.4100     2.33           Moved 0.29 km to water ⩾ 5 m deep (44.94 m)
+Melonguane       3.9900, 126.6700     13.64          None
+Paleleh          1.4500, 121.9500     2137.78        Latitude 1.45° for 1.045° N, NCEI site (33.19 m land), companion in 7.94 m (3.44 km away)
+Tanjung Sidupa   0.9000, 123.1800     land, 12.44    Moved 3.39 km to water ⩾ 5 m deep (8.31 m)
+Loloda           1.6700, 127.5800     land, 0.25     Moved 5.22 km to 6.78 m
+Ternate          0.8100, 127.3800     land, 154.50   Moved 2.24 km to 42.06 m

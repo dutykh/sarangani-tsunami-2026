@@ -1,0 +1,128 @@
+code,station,km,agency_nearby,assessment,sensor,max_rms_over_bg99,window_center_min,event_max_rms_m,background_p99_rms_m
+davo,Davao_PH,185.39,DAVAO,agency reported near these coordinates,rad,30.098,147.3,0.33309,0.011067
+TBSSI,"Talengen Tourism Pier, North Sulawesi",230.45,"TALENGEN, SULAWESI",agency reported near these coordinates,rad,33.995,113.3,0.2818,0.0082894
+BETSI,"Port of Beo, North Sulawesi",244.95,,empty IOC reply,,,,,
+bitu,Bitung,462.86,BITUNG,agency reported near these coordinates,rad,15.319,99.3,0.068754,0.0044881
+KMMSI,"Port of Kema Fishing, North Sulawesi",471.63,"KEMA, SULAWESI ISLAND",agency reported near these coordinates,rad,3.3866,206.3,0.069083,0.020399
+MRTMI,"Port of Bere-Bere, North Maluku",536.49,"BERE BERE, NORTH MALUKU",agency reported near these coordinates,rad,1.7492,97.3,0.040416,0.023105
+ms006,"Lahad Datu, Sabah",664.45,,empty IOC reply,,,,,
+AMTSI,"Port of Ampana, Central Sulawesi",813.05,,insufficient valid high-rate sea level,,,,,
+lega,Legaspi,851.14,,screen positive; attribution unconfirmed,rad,2.3933,344.3,0.0068192,0.0028493
+ms005,"Kudat, Sabah",918.55,,empty IOC reply,,,,,
+pele,Peleliu,1030.6,,no robust excess in screen,rad,0.29312,199.3,0.00077404,0.0026407
+mala,Malakal,1055.5,"MALAKAL ISLAND, CAROLINE ISLANDS",agency reported near these coordinates,ra3,4.9461,136.3,0.012293,0.0024854
+luba,Lubang,1057.2,,no robust excess in screen,rad,0.25791,116.3,0.012443,0.048244
+kame,Kamesang,1062.7,KAMESANG,agency reported near these coordinates,rad,2.9594,115.3,0.0050211,0.0016967
+imek,Imekang,1078.7,,screen positive; attribution unconfirmed,rad,1.716,157.3,0.0050211,0.0029261
+ambon,Ambon,1089.1,,no robust excess in screen,rad,0.93124,383.3,0.00517,0.0055517
+mani,Manila,1094.2,,no robust excess in screen,ra2,0.57747,532.3,0.0045479,0.0078757
+dgum,DART West of Agana,1132.3,,IOC mirror of DART 52405,,,,,
+dgum2,DART West of Agana,1132.3,,IOC mirror of DART 52405,,,,,
+subi,Subic_Bay,1150,,no robust excess in screen,ra2,0.75651,123.3,0.0044697,0.0059083
+tnan,Nansha Taiping Island,1291.5,,empty IOC reply,,,,,
+curri,Currimao,1467.3,,no robust excess in screen,rad,0.63179,322.3,0.80435,1.2731
+yapi,Yap Island,1504.5,,no robust excess in screen,ra2,0.80715,349.3,0.0035976,0.0044571
+saum,Saumlaki,1661,,no robust excess in screen,prs,0.96402,526.3,0.0021124,0.0021913
+SRMPI,"Port of Sarmi, Papua",1732.5,,screen positive; attribution unconfirmed,rad,2.1435,507.3,0.058872,0.027466
+dphi,DART NE of Manila,1845,,empty IOC reply,,,,,
+tlan,Lanyu,1869.4,,insufficient valid high-rate sea level,,,,,
+thou,Houbihu,1875.8,,insufficient valid high-rate sea level,,,,,
+lemba,Lembar,1879.1,,empty IOC reply,,,,,
+tsyu,Syunguangzuei,1881,,insufficient valid high-rate sea level,,,,,
+tdos,Dongshadao(Pratas),1906.4,,insufficient valid high-rate sea level,,,,,
+tdaw,Dawn,1914.1,,empty IOC reply,,,,,
+tfan,Fangliao,1924.8,,insufficient valid high-rate sea level,,,,,
+txil,Xiao Liuqiu,1929.4,,insufficient valid high-rate sea level,,,,,
+beno,Benoa,1934.3,,no robust excess in screen,ras,0.23981,635.3,0.0038048,0.015866
+tlyu,Lyudao,1935.7,,insufficient valid high-rate sea level,,,,,
+KUTBI,"Pier of PPI Kedonganan, Bali",1936.6,,no robust excess in screen,rad,0.84583,198.3,0.036134,0.04272
+tdon,Donggang,1939.9,,insufficient valid high-rate sea level,,,,,
+quin,Qui_Nhon,1954.5,,no robust excess in screen,enc,0.84957,141.3,0.0084903,0.0099936
+tfug,Fugang,1956,,insufficient valid high-rate sea level,,,,,
+tkao,Kaohsiung,1960,,insufficient valid high-rate sea level,,,,,
+sura,Surabaya,1973,,no robust excess in screen,pr2,0.59111,215.3,0.0042182,0.0071359
+GRJJI,"Port of Grajagan, East Java",1983.5,,no robust excess in screen,rad,1.0389,504.3,0.010773,0.01037
+tyon,Yongan,1984.4,,insufficient valid high-rate sea level,,,,,
+tche,Chenggong,1985.2,,insufficient valid high-rate sea level,,,,,
+txig,Xiaogang,1991.4,,insufficient valid high-rate sea level,,,,,
+tanp,Anping,2003.9,,insufficient valid high-rate sea level,,,,,
+tsic,Sicao,2008.7,,insufficient valid high-rate sea level,,,,,
+PAYJI,"Teluk Love, Payangan Beach, East Java",2013.8,,no robust excess in screen,rad,0.62271,397.3,0.24912,0.40005
+tshi,Shihti,2025.9,,insufficient valid high-rate sea level,,,,,
+tjia,Jiangjun,2029.6,,insufficient valid high-rate sea level,,,,,
+tdoj,Dongjidao,2046.3,,insufficient valid high-rate sea level,,,,,
+tcim,Cimei,2047.2,,insufficient valid high-rate sea level,,,,,
+vung,Vung Tau,2048.7,,no robust excess in screen,ra3,0.94439,562.3,0.010313,0.01092
+tdog,Dongshih,2053.6,,insufficient valid high-rate sea level,,,,,
+twun,Wungang,2055.8,,insufficient valid high-rate sea level,,,,,
+tboz,Bozihlia,2071.7,,insufficient valid high-rate sea level,,,,,
+thua,Hualien,2076.6,,insufficient valid high-rate sea level,,,,,
+tpen,Penghu,2081.7,,insufficient valid high-rate sea level,,,,,
+ishig,Ishigakijima,2084.9,ISHIGAKIKO,no robust excess in screen,rad,1.5378,339.3,0.014041,0.0091307
+tmai,Mailiao,2089,,insufficient valid high-rate sea level,,,,,
+tjib,Jibei,2099.4,,insufficient valid high-rate sea level,,,,,
+darw,Darwin_AU,2108.9,,no robust excess in screen,aqu,0.8133,183.3,0.0025228,0.003102
+thep,Heping Port,2109.4,,empty IOC reply,,,,,
+tluk,Lukang,2114.4,,empty IOC reply,,,,,
+ttai,Taichung Port,2133.5,,insufficient valid high-rate sea level,,,,,
+prig,Prigi,2136.7,,no robust excess in screen,prs,1.1914,464.3,0.019345,0.016238
+tsua,Su-ao,2139.2,,insufficient valid high-rate sea level,,,,,
+sema,Semarang,2141.1,,no robust excess in screen,prs,0.66252,395.3,0.010597,0.015995
+twai,Waipu,2167.3,,insufficient valid high-rate sea level,,,,,
+twus,Wushih,2169.9,,insufficient valid high-rate sea level,,,,,
+tful,Fulong,2184.9,,insufficient valid high-rate sea level,,,,,
+thsi,Hsinchu,2185.4,,insufficient valid high-rate sea level,,,,,
+qing,Qinglan,2187.7,,insufficient valid high-rate sea level,,,,,
+quar,Quarry Bay,2191.4,,no robust excess in screen,flt,0.35532,164.3,0.0092365,0.025995
+tlon,Longdong,2193.7,,insufficient valid high-rate sea level,,,,,
+tzha,ZhangTanLi,2200.4,,insufficient valid high-rate sea level,,,,,
+tkee,Keelung,2202.8,,insufficient valid high-rate sea level,,,,,
+shek,Shek Pik,2203.3,,no robust excess in screen,flt,0.87999,137.3,0.027301,0.031025
+tlia,Liaoluowan,2208,,insufficient valid high-rate sea level,,,,,
+tjhu,Jhuwei,2208.1,,insufficient valid high-rate sea level,,,,,
+tdas,Danshuei,2210.9,,insufficient valid high-rate sea level,,,,,
+tdan,Danhai,2212.1,,insufficient valid high-rate sea level,,,,,
+tshu,Shueitou,2214.2,,insufficient valid high-rate sea level,,,,,
+TASJI,"Baron Beach, Yogyakarta",2218,,no robust excess in screen,rad,0.85053,509.3,0.14569,0.17129
+tlin,Linshanbi,2221.2,,insufficient valid high-rate sea level,,,,,
+GESJI,"Gesing Beach, Panggang, Yogyakarta",2222.7,,no robust excess in screen,rad,0.85737,399.3,0.047115,0.054953
+shen,Shenzhen,2227.1,,insufficient valid high-rate sea level,,,,,
+dtru,DART North of Manus Is,2276.3,,empty IOC reply,,,,,
+dtru2,DART North of Manus Is,2276.3,,empty IOC reply,,,,,
+zhap,Zhapo,2277.7,,insufficient valid high-rate sea level,,,,,
+naha,Naha,2308.6,,no robust excess in screen,rad,1.1419,689.3,0.017197,0.01506
+guam,Guam (Apra Harbor),2317.1,,insufficient valid high-rate sea level,,,,,
+guam2,Guam (Apra Harbor),2317.1,,no robust excess in screen,pwl,1.2107,456.3,0.0057544,0.0047528
+cili,Cilacap,2318.5,,no robust excess in screen,ra2,0.74244,346.3,0.017535,0.023618
+pagb,"Pago Bay, Guam",2331.4,"PAGO BAY, GUAM",agency reported near these coordinates,noaa1,0.86489,227.3,0.0072139,0.0083408
+tmat,Matsu,2350.1,,insufficient valid high-rate sea level,,,,,
+rota,Rota,2394.4,,empty IOC reply,,,,,
+koli,"Kolinamil, Jakarta Port",2400,,no robust excess in screen,rad,0.94786,537.3,0.0088929,0.0093821
+djve,DART NNE of Dampier,2423.5,,"IOC mirror of 56003, 15 min only",,,,,
+djve2,DART NNE of Dampier,2423.5,,"IOC mirror of 56003, 15 min only",,,,,
+CIDJI,"Jayanti Beach, West Java",2442,,no robust excess in screen,rad,0.71143,382.3,0.072117,0.10137
+ms004,Pulau Perhentian,2466,,empty IOC reply,,,,,
+TINI,Tinian,2476.7,,empty IOC reply,,,,,
+saip,Saipan,2499.7,,empty IOC reply,,,,,
+groo,Groote Eylandt,2500.7,,no robust excess in screen,aqu,0.044617,341.3,0.0014114,0.031635
+TLBJI,"KEK Tanjung Lesung, Banten",2537.4,,empty IOC reply,,,,,
+trst,Torres_Strait_AU,2617.5,,no robust excess in screen,aqu,0.87906,303.3,0.0014658,0.0016674
+lomb,Lombrum_Manus_Is_PG,2620.2,,no robust excess in screen,aqu,1.5907,343.3,0.014353,0.0090231
+brom,Broome_AU,2642.6,,no robust excess in screen,aqu,0.83711,423.3,0.0025683,0.003068
+djvw,DART NW of Dampier,2733.1,,empty IOC reply,,,,,
+djvw2,DART NW of Dampier,2733.1,,empty IOC reply,,,,,
+ms002,"Kerachut, Penang",2752.8,,empty IOC reply,,,,,
+ffcj,Flying Fish Cove Jetty_Christmas_Is_AU,2790.1,,no robust excess in screen,rad,0.52918,329.3,0.0096783,0.018289
+chrs,Christmas_Island_AU,2790.1,,no robust excess in screen,rad,0.85783,330.3,0.0024028,0.002801
+dryu,DART Southeast of Miyazaki,2794.1,,"IOC mirror of 21420, candidate on NDBC record",,,,,
+dryu2,DART Southeast of Miyazaki,2794.1,,"IOC mirror of 21420, candidate on NDBC record",,,,,
+lank,Langkawi,2797.8,,no robust excess in screen,prs,0.5997,430.3,0.0043602,0.0072705
+ms001,"Porto Malai, Langkawi",2801.3,,empty IOC reply,,,,,
+ENGSI,"Port of Malakoni, Enggano, Bengkulu",2806.6,,no robust excess in screen,rad,0.8322,314.3,0.048149,0.057857
+pass,"Bungus, Padang, West Sumatra",2835.8,,no robust excess in screen,rad,0.83774,639.3,0.014075,0.016801
+pada,Padang,2836.6,,no robust excess in screen,ra2,0.78271,234.3,0.016525,0.021113
+ms003,Pulau Perak,2889.8,,empty IOC reply,,,,,
+SUBSI,"Pier of Air Bangis, West Sumatra",2914,,no robust excess in screen,rad,1.0998,443.3,0.054181,0.049263
+abur,Aburatsu,2963.8,ABURATSU,agency reported near these coordinates,rad,1.3769,393.3,0.042952,0.031194
+chuu,Chuuk,2972.1,,no robust excess in screen,rad,1.082,325.3,0.0033044,0.003054
+PEISI,"Pier of Pei-pei, West Sumatra",2981.3,,no robust excess in screen,rad,1.143,205.3,0.026771,0.023422

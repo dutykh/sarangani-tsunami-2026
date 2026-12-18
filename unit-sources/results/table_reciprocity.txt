@@ -1,0 +1,10 @@
+Station     Units  Samples per unit   Scope      Relative RMS (%)  Correlation   Article (%)
+Talengen      186                83   filtered           3.76407   0.99929217           3.8
+Davao         186                25   filtered           1.45034   0.99993335           1.4
+Bitung        186                58   filtered           1.05130   0.99994508           1.0
+Kema          186                58   filtered           2.06994   0.99978569           2.1
+DART          186                24   filtered           3.01079   0.99959764           3.0
+Malakal       186                45   filtered           5.82778   0.99830105           5.8
+Kiamba        186               300   full              41.29666   0.91507049
+Kalamansig    186               300   full              14.43392   0.98955780
+Maasim        186               300   full              41.55751   0.91277261

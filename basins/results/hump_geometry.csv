@@ -1,0 +1,3 @@
+source,source_lon,source_lat,sd02_nearest_depth_m,gebco_interpolated_depth_m,model_peak_m,sd02_water_volume_km3,fraction_full_plane_volume,minimum_wet_lon_in_0p13deg,minimum_wet_depth_in_0p13deg_m
+ridge52,125.6125,5.2,1374.8936,1469.75,1.0,2.263463270521499,0.9883165103167204,125.60416666666667,1364.709
+ridge48,125.6458333333,4.8,87.83354,105.00000003199148,1.0,2.28547987483797,0.9979298200754713,125.65416666666667,78.37537

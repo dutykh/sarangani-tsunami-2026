@@ -1,0 +1,97 @@
+{
+  "id": "us7000srb1",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      125.056,
+      5.5994,
+      56.991
+    ]
+  },
+  "time": 1780875461970,
+  "moment-tensor": [
+    {
+      "code": "us_7000srb1_mww",
+      "updateTime": 1786814819040,
+      "properties": {
+        "derived-depth": "35.5",
+        "derived-eventtime": "2026-06-07T23:38:02.100Z",
+        "derived-latitude": "5.5996",
+        "derived-longitude": "125.3661",
+        "derived-magnitude": "7.8",
+        "derived-magnitude-type": "Mww",
+        "nodal-plane-1-dip": "44.59",
+        "nodal-plane-1-rake": "76.78",
+        "nodal-plane-1-strike": "160.6",
+        "nodal-plane-2-dip": "46.88",
+        "nodal-plane-2-rake": "102.71",
+        "nodal-plane-2-strike": "358.86",
+        "scalar-moment": "5.74E+20",
+        "sourcetime-decaytime": "23",
+        "sourcetime-duration": "47",
+        "sourcetime-risetime": "24",
+        "sourcetime-type": "triangle",
+        "tensor-mpp": "-5.7155E+20",
+        "tensor-mrp": "3.686E+19",
+        "tensor-mrr": "5.3975E+20",
+        "tensor-mrt": "7.63E+19",
+        "tensor-mtp": "1.1263E+20",
+        "tensor-mtt": "3.18E+19"
+      }
+    },
+    {
+      "code": "us_7000srb1_mwc",
+      "updateTime": 1786814819040,
+      "properties": {
+        "derived-depth": "42",
+        "derived-eventtime": "2026-06-07T23:38:08.600Z",
+        "derived-latitude": "5.4681",
+        "derived-longitude": "125.0229",
+        "derived-magnitude": "7.8",
+        "derived-magnitude-type": "Mwc",
+        "nodal-plane-1-dip": "40.21",
+        "nodal-plane-1-rake": "89.35",
+        "nodal-plane-1-strike": "345.91",
+        "nodal-plane-2-dip": "49.79",
+        "nodal-plane-2-rake": "90.55",
+        "nodal-plane-2-strike": "166.76",
+        "scalar-moment": "5.98E+20",
+        "sourcetime-decaytime": "21.66",
+        "sourcetime-duration": "43.32",
+        "sourcetime-risetime": "21.66",
+        "sourcetime-type": "triangle",
+        "tensor-mpp": "-5.64E+20",
+        "tensor-mrp": "-9.769E+19",
+        "tensor-mrr": "5.8123E+20",
+        "tensor-mrt": "1.938E+19",
+        "tensor-mtp": "1.4123E+20",
+        "tensor-mtt": "-1.722E+19"
+      }
+    },
+    {
+      "code": "us_7000srb1_mwb",
+      "updateTime": 1786814819040,
+      "properties": {
+        "derived-depth": "57",
+        "derived-eventtime": "2026-06-07T23:37:40.500Z",
+        "derived-latitude": "5.5515",
+        "derived-longitude": "125.0263",
+        "derived-magnitude": "7.7",
+        "derived-magnitude-type": "Mwb",
+        "nodal-plane-1-dip": "50.28",
+        "nodal-plane-1-rake": "84.24",
+        "nodal-plane-1-strike": "330.55",
+        "nodal-plane-2-dip": "40.07",
+        "nodal-plane-2-rake": "96.89",
+        "nodal-plane-2-strike": "159.52",
+        "scalar-moment": "4.76E+20",
+        "tensor-mpp": "-3.6656E+20",
+        "tensor-mrp": "5.665E+19",
+        "tensor-mrr": "4.9471E+20",
+        "tensor-mrt": "-7.567E+19",
+        "tensor-mtp": "1.3953E+20",
+        "tensor-mtt": "-1.2815E+20"
+      }
+    }
+  ]
+}

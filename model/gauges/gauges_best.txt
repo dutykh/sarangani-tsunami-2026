@@ -1,0 +1,22 @@
+21
+3.590278 125.581944 1 #Talengen (TBSSI)
+7.154167 125.665278 2 #Davao (davo)
+1.437500 125.188889 3 #Bitung (bitu)
+1.358333 125.084722 4 #Kema (KMMSI)
+12.991670 132.225000 5 #DART 52405
+7.341670 134.425000 6 #Malakal (mala)
+5.969444 124.591667 11 #Kiamba (PHIVOLCS 1.48 m)
+6.547222 124.045833 12 #Kalamansig (PHIVOLCS 0.84 m)
+5.851389 124.990278 13 #Maasim (PHIVOLCS 0.48 m)
+6.891670 122.025000 14 #Zamboanga (PHIVOLCS 0.25 m)
+6.948611 126.218056 15 #Mati (PHIVOLCS 0.21 m)
+5.829167 125.200000 16 #Glan (uplift site, offshore)
+3.605556 125.494444 21 #Tahuna (BMKG 0.30 m)
+2.730000 125.410000 22 #Ulu Siau (BMKG 0.18 m)
+3.990000 126.670000 23 #Melonguane (BMKG 0.32 m)
+1.450000 121.950000 24 #Paleleh (BMKG 0.45 m)
+0.900000 123.180000 25 #Tanjung Sidupa (BMKG 0.32 m)
+1.670000 127.580000 26 #Loloda (BMKG 0.09 m)
+0.810000 127.380000 27 #Ternate (BMKG 0.14 m)
+3.590277778 125.576388889 101 # Talengen deeper companion, deeper companion to very shallow nearest wet cell
+7.152777778 125.662500000 102 # Davao wet proxy, wet companion to dry exact coordinate

@@ -1,0 +1,36 @@
+Davao Gulf, five longest periods
+   case  order  period_min  gauge_relative  local_rms
+SD05_15      1   60.744652        0.558108   0.838858
+SD05_15      2   43.084679        0.185526   0.549915
+SD05_15      3   28.235646        0.347398   0.301478
+SD05_15      4   27.611645        0.005243   0.005236
+SD05_15      5   26.677780        0.003002   0.002685
+Davao Gulf, largest local RMS in the 27 to 29 minute band on the nested grids
+         case  order  period_min  gauge_relative  local_rms
+      SD05_15      3   28.235646        0.347398   0.301478
+      SD05_10      5   28.207361        0.081850   0.086327
+      SD05_30      4   28.640683        0.894536   0.794789
+  mouth_south      3   28.743261        0.397577   0.330555
+  mouth_north      3   27.692339        0.269924   0.245227
+mouth_plus5km      3   28.606001        0.386002   0.324974
+Davao Gulf, absolute maximum of the third mode for two depth thresholds
+Depth > 0 m, relative height 1.0000, depth 0.168 m, 125.4833° E, 6.9667° N, 28.726 km from gauge
+Depth > 10 m, relative height 0.3623, depth 51.026 m, 125.6750° E, 7.1250° N, 3.459 km from gauge
+Buchwald rectangular ridge, minima of group speed
+ mode  period_min  group_m_s  wavelength_km
+    1   27.584636 132.777826     260.237146
+    2   15.389482 126.772479     154.882557
+Sangihe ridge, fundamental mode with 0.025° station spacing and 250 m transverse mesh
+bathymetry  source_lat  arrival_14min_min  arrival_11.4min_min
+     GEBCO    4.800000          87.065990           100.190974
+     GEBCO    5.200000          95.268271           108.572885
+     GEBCO    5.400000         109.674158           125.145363
+      SD02    4.800000          68.962671            73.213337
+      SD02    5.200000          77.249751            81.707608
+      SD02    5.400000         103.367665           106.517546
+Arrival slopes over 11.4 to 14 min, 2496 intervals, minimum -13.257206, maximum -0.184434 min per min
+Maximum absolute difference of group speeds at 14 min over 14 modes, 4.485e-11 m/s
+Talengen response to each one-metre initial hump
+ source  crossing_min  first_crest_min  first_crest_m  highest_crest_1h_min  highest_crest_1h_m  model_94min_m  model_100min_m
+ridge52     29.250000        34.200000       0.407912             55.350000            1.114392       0.181697        0.173985
+ridge48     24.600000        29.700000       0.420003             52.650000            1.195312       0.626041       -0.400654

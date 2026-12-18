@@ -1,0 +1,2 @@
+station,lon,lat,dE_mm,dN_mm,dU_mm,sE_mm,sN_mm,sU_mm,source
+PGEN,125.13166,6.06491,-31,167,70,4,19,9,A. Rashidi offsets and NGL daily scatter

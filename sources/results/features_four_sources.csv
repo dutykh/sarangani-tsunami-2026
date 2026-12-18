@@ -1,0 +1,113 @@
+column,site,feature,horizon_min,value_m,time_min
+KK all data,DART,first crest,180,0.012557262781624596,86.3
+KK on USGS plane,DART,first crest,180,0.008436937957649368,89.3
+KK best plane,DART,first crest,180,0.01032669739937384,87.3
+USGS v1,DART,first crest,180,0.004783529375754341,92.3
+KK all data,DART,first trough,180,-0.00511374410469729,99.3
+KK on USGS plane,DART,first trough,180,-0.006655099035549868,96.3
+KK best plane,DART,first trough,180,-0.004633698427405285,97.3
+USGS v1,DART,first trough,180,-0.0020899714863528156,98.3
+KK all data,"Talengen, 16.39 m",at observed early crest,180,0.20101101811878844,34.3
+KK on USGS plane,"Talengen, 16.39 m",at observed early crest,180,0.19585668008642365,34.3
+KK best plane,"Talengen, 16.39 m",at observed early crest,180,0.19807169086270623,34.3
+USGS v1,"Talengen, 16.39 m",at observed early crest,180,0.10698038180300709,34.3
+KK all data,"Talengen, 6.35 m",at observed early crest,180,0.18339354880107972,34.3
+KK all data,"Talengen, 16.39 m",at observed late trough,180,-0.04177473103026179,94.3
+KK on USGS plane,"Talengen, 16.39 m",at observed late trough,180,-0.40721077727907806,94.3
+KK best plane,"Talengen, 16.39 m",at observed late trough,180,-0.1794119874896226,94.3
+USGS v1,"Talengen, 16.39 m",at observed late trough,180,-0.2982592411805387,94.3
+KK all data,"Talengen, 6.35 m",at observed late trough,180,-0.056725512089337495,94.3
+KK all data,"Talengen, 16.39 m",at observed late crest,180,0.1086959753322642,100.3
+KK on USGS plane,"Talengen, 16.39 m",at observed late crest,180,0.09699343689869618,100.3
+KK best plane,"Talengen, 16.39 m",at observed late crest,180,0.15483721029258035,100.3
+USGS v1,"Talengen, 16.39 m",at observed late crest,180,0.11888566113048135,100.3
+KK all data,"Talengen, 6.35 m",at observed late crest,180,0.04115590908269956,100.3
+KK all data,"Talengen, 16.39 m",early crest,180,0.20101101811878844,34.3
+KK on USGS plane,"Talengen, 16.39 m",early crest,180,0.19585668008642365,34.3
+KK best plane,"Talengen, 16.39 m",early crest,180,0.19807169086270623,34.3
+USGS v1,"Talengen, 16.39 m",early crest,180,0.10925394138912652,33.3
+KK all data,"Talengen, 6.35 m",early crest,180,0.24870460414301962,35.3
+KK all data,"Talengen, 16.39 m",late trough lobe,180,-0.17586769591937304,90.3
+KK on USGS plane,"Talengen, 16.39 m",late trough lobe,180,-0.40721077727907806,94.3
+KK best plane,"Talengen, 16.39 m",late trough lobe,180,-0.19338524490571715,95.3
+USGS v1,"Talengen, 16.39 m",late trough lobe,180,-0.2982592411805387,94.3
+KK all data,"Talengen, 6.35 m",late trough lobe,180,-0.38986780744339256,88.3
+KK all data,"Talengen, 16.39 m",late crest lobe,180,0.16673191434835405,101.3
+KK on USGS plane,"Talengen, 16.39 m",late crest lobe,180,0.1945442207754414,98.3
+KK best plane,"Talengen, 16.39 m",late crest lobe,180,0.18866244680650468,101.3
+USGS v1,"Talengen, 16.39 m",late crest lobe,180,0.11888566113048135,100.3
+KK all data,"Talengen, 6.35 m",late crest lobe,180,0.3116462259621779,102.3
+KK all data,"Davao, 50.65 m",first drawdown window,180,-0.031949992121025804,28.3
+KK on USGS plane,"Davao, 50.65 m",first drawdown window,180,-0.07861227395194594,30.3
+KK best plane,"Davao, 50.65 m",first drawdown window,180,-0.03324319413437217,29.3
+USGS v1,"Davao, 50.65 m",first drawdown window,180,-0.040092992855103995,29.3
+KK all data,"Davao, 34.93 m",first drawdown window,180,-0.03237138435464613,28.3
+KK all data,"Davao, 50.65 m",first signed lobe,180,0.2999569098082362,37.3
+KK on USGS plane,"Davao, 50.65 m",first signed lobe,180,-0.07861227395194594,30.3
+KK best plane,"Davao, 50.65 m",first signed lobe,180,0.3062519321579331,39.3
+USGS v1,"Davao, 50.65 m",first signed lobe,180,0.19703118238942313,42.3
+KK all data,"Davao, 34.93 m",first signed lobe,180,0.3086694741197882,37.3
+KK all data,"Davao, 50.65 m",following opposite lobe,180,-0.5951083631274647,49.3
+KK on USGS plane,"Davao, 50.65 m",following opposite lobe,180,0.3681920843931836,41.3
+KK best plane,"Davao, 50.65 m",following opposite lobe,180,-0.5400494683282806,50.3
+USGS v1,"Davao, 50.65 m",following opposite lobe,180,-0.18893213418666946,53.3
+KK all data,"Davao, 34.93 m",following opposite lobe,180,-0.6038629729861217,49.3
+KK all data,"Davao, 50.65 m",late packet crest,240,0.6388292160896701,177.3
+KK on USGS plane,"Davao, 50.65 m",late packet crest,240,0.6205214834309426,178.3
+KK best plane,"Davao, 50.65 m",late packet crest,240,0.6383531674327041,178.3
+USGS v1,"Davao, 50.65 m",late packet crest,240,0.39569431463325366,179.3
+KK all data,"Davao, 34.93 m",late packet crest,240,0.7002651951701877,179.3
+KK all data,"Davao, 50.65 m",at observed late crest,240,-0.33624938357163875,187.3
+KK on USGS plane,"Davao, 50.65 m",at observed late crest,240,-0.22807884050440397,187.3
+KK best plane,"Davao, 50.65 m",at observed late crest,240,-0.2589869152642417,187.3
+USGS v1,"Davao, 50.65 m",at observed late crest,240,-0.11218542155690747,187.3
+KK all data,"Davao, 34.93 m",at observed late crest,240,-0.3546458954299063,187.3
+KK all data,"Davao, 50.65 m",late packet trough,240,-0.502559021478393,141.3
+KK on USGS plane,"Davao, 50.65 m",late packet trough,240,-0.4652154134961929,142.3
+KK best plane,"Davao, 50.65 m",late packet trough,240,-0.4508947566805635,141.3
+USGS v1,"Davao, 50.65 m",late packet trough,240,-0.33010110075188864,164.3
+KK all data,"Davao, 34.93 m",late packet trough,240,-0.47529580859104215,141.3
+KK all data,Bitung,first signed lobe,180,0.07941522045160847,59.3
+KK on USGS plane,Bitung,first signed lobe,180,0.10873980262811203,59.3
+KK best plane,Bitung,first signed lobe,180,0.08767873907656767,59.3
+USGS v1,Bitung,first signed lobe,180,0.07668504618883888,59.3
+KK all data,Bitung,following opposite lobe,180,-0.08350321141190928,69.3
+KK on USGS plane,Bitung,following opposite lobe,180,-0.13738097967782645,70.3
+KK best plane,Bitung,following opposite lobe,180,-0.09859317508306605,69.3
+USGS v1,Bitung,following opposite lobe,180,-0.11458185457927623,70.3
+KK all data,Bitung,late packet crest,180,0.3018502572252493,100.3
+KK on USGS plane,Bitung,late packet crest,180,0.35240471332435674,99.3
+KK best plane,Bitung,late packet crest,180,0.3191592792805035,99.3
+USGS v1,Bitung,late packet crest,180,0.2509216967873822,100.3
+KK all data,Bitung,late packet trough,180,-0.16787058381606879,88.3
+KK on USGS plane,Bitung,late packet trough,180,-0.26690390425144256,114.3
+KK best plane,Bitung,late packet trough,180,-0.19941193196384427,114.3
+USGS v1,Bitung,late packet trough,180,-0.25260501451361445,114.3
+KK all data,Bitung,at observed late crest,180,0.28894178070018783,101.3
+KK on USGS plane,Bitung,at observed late crest,180,0.30826837834089105,101.3
+KK best plane,Bitung,at observed late crest,180,0.29278044008383064,101.3
+USGS v1,Bitung,at observed late crest,180,0.24193421546384436,101.3
+KK all data,Bitung,at observed late trough,180,-0.1191443036811934,112.3
+KK on USGS plane,Bitung,at observed late trough,180,-0.22870524146105015,112.3
+KK best plane,Bitung,at observed late trough,180,-0.14914519665051112,112.3
+USGS v1,Bitung,at observed late trough,180,-0.23966858302867516,112.3
+Observed,DART,first crest,180,0.009130895098585098,91.3
+Observed,DART,first trough,180,-0.00845640213980101,97.3
+Observed,Talengen,at observed early crest,180,0.24535774587975645,34.3
+Observed,Talengen,at observed late trough,180,-0.943880474165986,94.3
+Observed,Talengen,at observed late crest,180,0.5885655403494614,100.3
+Observed,Talengen,early crest,180,0.24535774587975645,34.3
+Observed,Talengen,late trough lobe,180,-0.943880474165986,94.3
+Observed,Talengen,late crest lobe,180,0.5885655403494614,100.3
+Observed,Davao,first drawdown window,180,-0.07137951614943949,36.3
+Observed,Davao,first signed lobe,180,-0.07137951614943949,36.3
+Observed,Davao,following opposite lobe,180,0.2988226147267543,47.3
+Observed,Davao,late packet crest,240,0.6293174505280135,187.3
+Observed,Davao,at observed late crest,240,0.6293174505280135,187.3
+Observed,Davao,late packet trough,240,-0.7028081023714932,145.3
+Observed,Bitung,first signed lobe,180,0.0877144484206589,58.3
+Observed,Bitung,following opposite lobe,180,-0.11309897690512472,69.3
+Observed,Bitung,late packet crest,180,0.23192388799060915,101.3
+Observed,Bitung,late packet trough,180,-0.19024560019145298,112.3
+Observed,Bitung,at observed late crest,180,0.23192388799060915,101.3
+Observed,Bitung,at observed late trough,180,-0.19024560019145298,112.3
