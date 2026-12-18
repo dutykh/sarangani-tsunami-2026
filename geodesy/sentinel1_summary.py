@@ -5,10 +5,12 @@
 """The numbers of the article on the ascending Sentinel-1D interferogram, from its 2 km block medians.
 
 The table data/sentinel1_ascending_T69_blocks.csv keeps the blocks where at least 30 per cent of the pixels
-are coherent. The script prints where they lie, the displacement towards the satellite around General
-Santos and Glan, and the few blocks left at the tip of the peninsula, south of 5.6 N, where the L-band
-interferograms of ALOS-2 and ALOS-4 measure more than a metre. Displacements are relative to the reference
-point of HyP3, 6.9854 N, 125.2759 E.
+are coherent. That threshold lets some pixels over water through, so the share of each block below sea level
+in the depth grids of the tsunami model, recorded in data/sentinel1_blocks_water.csv by sentinel1_water.py,
+separates the land blocks (less than a quarter below sea level) from the others. The script prints where the
+blocks lie, the displacement towards the satellite around General Santos and Glan, and the few blocks left
+at the tip of the peninsula, south of 5.6 N, where the L-band interferograms of ALOS-2 and ALOS-4 measure
+more than a metre. Displacements are relative to the reference point of HyP3, 6.9854 N, 125.2759 E.
 
     python3 sentinel1_summary.py
 """
@@ -19,8 +21,10 @@ import pandas as pd
 
 HERE = Path(__file__).resolve().parent
 TABLE = HERE / "data" / "sentinel1_ascending_T69_blocks.csv"
+WATER = HERE / "data" / "sentinel1_blocks_water.csv"
 PLACES = {"General Santos": (125.17, 6.10), "Glan": (125.20, 5.83)}  # as in data/locations.csv and the gauges
 RADIUS_KM = 20.0
+LAND = 0.25  # largest share of a land block below sea level
 TIP_LAT = 5.6
 
 
@@ -31,22 +35,36 @@ def within(d, lon0, lat0, km):
     return d[np.hypot(dx, dy) <= km]
 
 
+def span(cm):
+    """Range and median of a set of displacements in cm."""
+    return f"{cm.min():.1f} to {cm.max():.1f} cm, median {cm.median():.1f} cm"
+
+
 def main():
     d = pd.read_csv(TABLE)
-    cm = 100 * d.los_toward_m
+    water = pd.read_csv(WATER)
+    if not (np.array_equal(water.lon_deg, d.lon_deg) and np.array_equal(water.lat_deg, d.lat_deg)):
+        raise SystemExit("The two tables do not list the same blocks in the same order")
+    d["water"] = water.water_fraction
+    d["cm"] = 100 * d.los_toward_m
+    land = d[d.water < LAND]
     incidence = np.degrees(np.arccos(d.los_u))
     print(f"{len(d)} blocks of 2 km between {d.lon_deg.min():.2f} and {d.lon_deg.max():.2f} E, "
           f"{d.lat_deg.min():.2f} and {d.lat_deg.max():.2f} N; {int((d.lat_deg >= 5.8).sum())} lie north of 5.8 N")
     print(f"Coherent pixels per block {d.n_pixels.min()} to {d.n_pixels.max()} of 2500; "
           f"incidence {incidence.min():.1f} to {incidence.max():.1f} degrees")
-    print(f"Displacement towards the satellite {cm.min():.1f} to {cm.max():.1f} cm, median {cm.median():.1f} cm")
+    print(f"Below sea level: {int((d.water >= 0.25).sum())} blocks for at least a quarter, "
+          f"{int((d.water >= 0.5).sum())} for at least half, {int((d.water >= 1).sum())} entirely")
+    print(f"All {len(d)} blocks: {span(d.cm)}; the {len(land)} land blocks: {span(land.cm)}")
     for name, (lon0, lat0) in PLACES.items():
-        s = 100 * within(d, lon0, lat0, RADIUS_KM).los_toward_m
-        print(f"Within {RADIUS_KM:g} km of {name}: {len(s)} blocks, {s.min():.1f} to {s.max():.1f} cm, "
-              f"median {s.median():.1f} cm")
+        near, near_land = within(d, lon0, lat0, RADIUS_KM), within(land, lon0, lat0, RADIUS_KM)
+        print(f"Within {RADIUS_KM:g} km of {name}: {len(near)} blocks, {span(near.cm)}; "
+              f"{len(near_land)} land blocks, {span(near_land.cm)}")
     tip = d[d.lat_deg < TIP_LAT].sort_values("lat_deg")
-    values = ", ".join(f"{100 * v:.1f}" for v in tip.los_toward_m)
-    print(f"South of {TIP_LAT} N: {len(tip)} blocks, {values} cm, median {100 * tip.los_toward_m.median():.1f} cm")
+    print(f"South of {TIP_LAT} N, {len(tip)} blocks:")
+    for row in tip.itertuples():
+        kind = "land" if row.water < LAND else f"{row.water:.0%} below sea level"
+        print(f"  {row.lon_deg:.3f} E, {row.lat_deg:.3f} N: {row.cm:.1f} cm ({kind})")
 
 
 if __name__ == "__main__":

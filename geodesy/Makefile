@@ -12,7 +12,7 @@ RUN = nice -n 15 $(PYTHON)
 .NOTPARALLEL:
 .PHONY: all figures tables reproduce check land search bounds coast resolution \
         responses seabed regional validation joint capped surface fits radar layers \
-        sentinel1 sentinel1-blocks
+        sentinel1 sentinel1-water sentinel1-blocks
 
 all: figures tables
 
@@ -28,7 +28,7 @@ tables:
 	$(RUN) table_jointfinal.py
 
 # The standard runs use the distributed Green functions and the reduced radar observations.
-reproduce: check land search bounds coast resolution responses regional seabed validation fits surface joint capped sentinel1 \
+reproduce: check land search bounds coast resolution responses regional seabed validation fits surface joint capped sentinel1-water sentinel1 \
            figures tables
 
 check:
@@ -85,6 +85,10 @@ capped:
 # The ascending Sentinel-1D interferogram, from its recorded 2 km block medians.
 sentinel1:
 	$(RUN) sentinel1_summary.py
+
+# The share of each of its blocks below sea level, from the depth grids of the model in the Zenodo archive.
+sentinel1-water:
+	$(RUN) sentinel1_water.py
 
 # Optional inputs from GSI and the static FK program.
 radar:

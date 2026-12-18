@@ -75,7 +75,7 @@ python3 fetch_data.py     # the heavy files, from the Zenodo record of the repos
 make reproduce            # every computation again
 ```
 
-`make figures` and `make tables` need only the files of this repository and take about a minute. The heavy files (the depth grids of the tsunami model, the seabed displacements of the sources, the gauge records of the simulations, the responses of the unit sources, the seismograms and the Green's functions, about 1 GB in all) are kept in the Zenodo record of the repository, doi:10.5281/zenodo.25392989, one archive per folder; `fetch_data.py` puts them back at their places and checks each against `heavy-files.sha256`, and `python3 fetch_data.py seismic` fetches the files of one folder only. `make reproduce` then repeats the computations behind the recorded results, folder by folder, and compares what it finds with them. On a desktop computer (Ubuntu 26.04, AMD Ryzen 9 9950X3D, one thread in each process) it takes about an hour and a half, most of it in the 11 300 random draws of the seismic tests, which run in two processes; `make -C seismic reproduce DRAWS=24` repeats those tests with 24 draws each in about seven minutes. Every folder has a README that explains what it computes, lists its files with their units and gives each finer target of its Makefile with its running time. The figures drawn by the scripts are identical, pixel for pixel at 150 dots per inch, to those of the submitted article, and the tables printed by the scripts agree with it number for number. Two figures, `fig_records.pdf` and `fig_spectra.pdf`, have their fonts embedded by Cairo, which writes the time into the file, so git reports them as modified after each drawing although their pages are unchanged.
+`make figures` and `make tables` need only the files of this repository and take about a minute. The heavy files (the depth grids of the tsunami model, the seabed displacements of the sources, the gauge records of the simulations, the responses of the unit sources, the seismograms and the Green's functions, about 1 GB in all) are kept in the Zenodo record of the repository, doi:10.5281/zenodo.25393379, one archive per folder; `fetch_data.py` puts them back at their places and checks each against `heavy-files.sha256`, and `python3 fetch_data.py seismic` fetches the files of one folder only. `make reproduce` then repeats the computations behind the recorded results, folder by folder, and compares what it finds with them. On a desktop computer (Ubuntu 26.04, AMD Ryzen 9 9950X3D, one thread in each process) it takes about an hour and a half, most of it in the 11 300 random draws of the seismic tests, which run in two processes; `make -C seismic reproduce DRAWS=24` repeats those tests with 24 draws each in about seven minutes. Every folder has a README that explains what it computes, lists its files with their units and gives each finer target of its Makefile with its running time. The figures drawn by the scripts are identical, pixel for pixel at 150 dots per inch, to those of the submitted article, and the tables printed by the scripts agree with it number for number. Two figures, `fig_records.pdf` and `fig_spectra.pdf`, have their fonts embedded by Cairo, which writes the time into the file, so git reports them as modified after each drawing although their pages are unchanged.
 
 ## Contents
 
@@ -155,9 +155,9 @@ D. Dutykh and A. Rashidi, The tsunami of the 7 June 2026 Mw 7.8 Sarangani earthq
 
 Until it is published, please cite the codes and the data through their Zenodo record:
 
-D. Dutykh and A. Rashidi, The tsunami of the 7 June 2026 Sarangani earthquake: codes and data, version 1.1.0, Zenodo (2026), doi:10.5281/zenodo.25392989.
+D. Dutykh and A. Rashidi, The tsunami of the 7 June 2026 Sarangani earthquake: codes and data, version 1.1.1, Zenodo (2026), doi:10.5281/zenodo.25393379.
 
-https://doi.org/10.5281/zenodo.25392989
+https://doi.org/10.5281/zenodo.25393379
 
 The DOI 10.5281/zenodo.25386762 gathers every version of the record and leads to the latest.
 

@@ -29,7 +29,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 MANIFEST = ROOT / "heavy-files.sha256"
 ZENODO_API = "https://zenodo.org/api/records/{record}"
-ZENODO_RECORD = "25392989"  # doi:10.5281/zenodo.25392989, version 1.1.0
+ZENODO_RECORD = "25393379"  # doi:10.5281/zenodo.25393379, version 1.1.1
 CHUNK = 8 * 1024 * 1024
 ATTEMPTS = 12
 
