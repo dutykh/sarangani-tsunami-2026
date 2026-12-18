@@ -49,6 +49,7 @@ Run `make check` for a short calculation that solves the five fault models, appl
 | `make surface` | 2 min 10 s | Repeat 1176 weight choices, constrained and free fits, recovery and null experiments. The withheld scores in `surface_held.csv` are 0.876, 0.861 and 0.890 |
 | `make joint` | 8 min 29 s | Repeat the joint fits, controls, withheld predictions and residual simulations. The northern null counts are 78, 66 and 0 out of 100 |
 | `make capped` | 4 min 4 s | Refit the gain in each moment-constrained null trial. The corresponding counts are 81, 84 and 0 |
+| `make sentinel1` | 1 s | Summarise the 2113 block medians of the ascending Sentinel-1D interferogram. Within 20 km of Glan the motion towards the satellite is 2.7 to 14.1 cm, and the six blocks south of 5.6° N give a median of 2.0 cm |
 
 To vary one assumption, run `python3 invert.py long --north` (about 1 s) or `python3 fit_surface.py` (about 0.3 s). The first command gives 5.43 × 10²⁰ N m and zero southern moment. The second uses the recorded gain and weights. The model names for `invert.py` are `pair`, `layered`, `double`, `bend` and `long`. Options include `--cap 6.12` for the moment ceiling, `--gain 1` for unit dynamic gain, `--dart 1` for equal gauge weights after scaling, and `--omit Talengen` to omit that station. Use `--output results/trial` to keep a new slip solution separate.
 
@@ -92,6 +93,7 @@ Longitudes and latitudes are in degrees east and north. Depths of faults are pos
 | `data/clock.csv`, `waves.csv`, `unit_points.csv` | Validity masks, 293 fitted samples and scales in m, filtered unit step, station indices from zero and recorder locations and depths in m |
 | `data/gaussians.csv`, `water_settings.csv`, `regional_samples.csv` | Gaussian centres and radii in km, surface weights and gain, regional times in s and displacements and scales in m |
 | `data/ocean.npz`, `coastline.csv`, `ridge.csv` | Unit-source grid vectors `lon`, `lat` and Boolean `wet` mask in increasing latitude, coast segments and ridge axis |
+| `data/sentinel1_ascending_T69_blocks.csv`, `sentinel1_hyp3_metadata.txt` | The 2113 block medians of 2 km of the ascending Sentinel-1D interferogram by Amin Rashidi: block centre, displacement towards the satellite in m, unit vector from the ground to the satellite in east, north and up, coherent pixels out of 2500 and median absolute deviation in m; the settings that HyP3 recorded for the product |
 | `models/fixed_*.csv`, `fit_*.csv`, `centroids.csv` | Earlier and fitted slip in m, scene planes, misfits, moments and centroids. The layered centroid is labelled `refitted` |
 | `models/capped_search.csv`, `selection.csv`, `alternate_cv.csv`, `layered_cv.csv` | Geometry and smoothing scores, selected candidates and alternative spatial partition |
 | `models/pair.csv`, `layered.csv`, `resolution.csv`, `bootstrap*.csv`, `checkerboard*.csv` | Land fits on identical faults, response norms after covariance weighting and ramp removal, residual simulations and synthetic recovery. Bootstrap units follow the quantity in each row |
@@ -120,9 +122,31 @@ The command `python3 seabed.py --runs ../unit-sources/runs` repeats the reciproc
 
 The command `python3 geometry.py pair data/pair_mesh.csv results/new` constructs rectangular dislocation responses and fits a mesh in about 1 s. To examine another geometry, use a separate mesh CSV with unique sheet and patch indices. For `double` or `bend`, add `--bathy ../unit-sources/data/bathy.SD02.grd`. This alternative computes a Gaussian projection of each new patch, about 2.8 s per patch including both rakes. Check the relative errors in `projection.csv` before interpreting the result. The archived joint fits use the unprojected responses.
 
+## The ascending Sentinel-1D interferogram
+
+The descending L-band scenes cannot separate vertical from horizontal motion, so Amin Rashidi computed the ascending C-band interferogram of Sentinel-1D on track 69, from 4 to 16 June 2026, through HyP3, the processing service of the Alaska Satellite Facility, to test whether an ascending orbit could. The interferogram stays coherent on the mainland north of about 5.8° N, with up to 14.1 cm of motion towards the satellite within 20 km of Glan, but it decorrelates over the steep and vegetated tip of the peninsula: the six blocks left south of 5.6° N give a median of 2.0 cm, where the L-band scenes measure more than a metre. The article uses the interferogram for this test only, and no inversion uses it.
+
+The table `data/sentinel1_ascending_T69_blocks.csv` holds its block medians. The image of 40 m pixels is cut into blocks of 50 × 50 pixels, and a block is kept when at least 30 per cent of its pixels have a coherence of 0.3 or more. The displacements are positive towards the satellite and relative to the unwrapping reference point of HyP3, at 6.9854° N, 125.2759° E. The unit vector from the ground to the satellite follows from the elevation `θ` of the satellite above the horizontal (`lv_theta`) and the orientation `φ` of its direction, counted counter-clockwise from east (`lv_phi`):
+
+```text
+e = cos θ cos φ,     n = cos θ sin φ,     u = sin θ
+```
+
+The command `make sentinel1` prints the numbers quoted above from this table.
+
+The full-resolution product, about 730 MB, is not distributed, since anyone can order it again: the processing is deterministic, and a new order with the same settings gives the same files, except perhaps for the reference point. An order needs a free [NASA Earthdata account](https://urs.earthdata.nasa.gov), costs 15 of the 8000 free monthly HyP3 credits and takes 30 to 60 minutes.
+
+In the browser, sign in to [ASF Vertex](https://search.asf.alaska.edu) and search for the list of the two granules `S1D_IW_SLC__1SDV_20260604T095531_20260604T095601_003085_005566_3755` (reference) and `S1D_IW_SLC__1SDV_20260616T095531_20260616T095602_003260_005B2E_4D19` (secondary). Pair them in the Baseline tool and add the pair to the On Demand queue as InSAR GAMMA with 10 × 2 looks, a phase filter of 0.6, no water mask, and the look vectors and displacement maps included; download the product once the job has succeeded and unpack it into a directory `DIR`.
+
+With Python, `python3 sentinel1_hyp3.py DIR` submits the same job with the package `hyp3_sdk`, waits for it and unpacks the product into `DIR`.
+
+Then `make sentinel1-blocks S1=DIR` remakes the block medians from the GeoTIFFs `*_los_disp.tif`, `*_corr.tif`, `*_lv_theta.tif` and `*_lv_phi.tif`, with Pillow and NumPy, into `results/sentinel1_ascending_T69_blocks.csv`, and compares them with the recorded table. A different reference point shifts all the blocks by one constant, which the comparison reports before the largest remaining difference. The settings that HyP3 recorded for the product of the article, `S1DD_20260604T095531_20260616T095531_VVP012_INT40_G_ueF_979C` of the job `a0e9be50-2a8a-45b0-813d-76f86cb18ac3`, are in `data/sentinel1_hyp3_metadata.txt`.
+
 ## Data and credits
 
 The descending ALOS-2/ALOS-4 interferometric result data were processed by and were provided from the Geospatial Information Authority of Japan [10.57499/RESEARCH_2026_005](https://doi.org/10.57499/RESEARCH_2026_005). The ownership of ALOS-2/PALSAR-2 and ALOS-4/PALSAR-3 data belongs to JAXA.
+
+The ascending Sentinel-1D interferogram contains modified Copernicus Sentinel data 2026, processed by ESA, and was processed by ASF DAAC HyP3 2026 using the hyp3_gamma plugin version 9.1.0 running GAMMA release 20240627 ([HyP3](https://doi.org/10.5281/zenodo.3962581)). Its block medians and the scripts `sentinel1_hyp3.py` and `sentinel1_blocks.py` are by Amin Rashidi.
 
 The GNSS offsets come from NAMRIA PAGeNet and the Nevada Geodetic Laboratory. Coastal reports draw on PHIVOLCS surveys, the University of the Philippines NOAH team and the [GEER reconnaissance report, Figure 4-2](https://doi.org/10.18118/G6NM2F). The sea-level records come from IOC/VLIZ and NOAA NDBC. The [observations](../observations/) directory describes their processing.
 

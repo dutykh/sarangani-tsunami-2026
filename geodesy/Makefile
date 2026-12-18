@@ -11,7 +11,8 @@ RUN = nice -n 15 $(PYTHON)
 
 .NOTPARALLEL:
 .PHONY: all figures tables reproduce check land search bounds coast resolution \
-        responses seabed regional validation joint capped surface fits radar layers
+        responses seabed regional validation joint capped surface fits radar layers \
+        sentinel1 sentinel1-blocks
 
 all: figures tables
 
@@ -27,7 +28,8 @@ tables:
 	$(RUN) table_jointfinal.py
 
 # The standard runs use the distributed Green functions and the reduced radar observations.
-reproduce: check land search bounds coast resolution responses regional seabed validation fits surface joint capped figures tables
+reproduce: check land search bounds coast resolution responses regional seabed validation fits surface joint capped sentinel1 \
+           figures tables
 
 check:
 	$(RUN) check.py
@@ -80,6 +82,10 @@ joint:
 capped:
 	$(RUN) joint.py --capped-nulls
 
+# The ascending Sentinel-1D interferogram, from its recorded 2 km block medians.
+sentinel1:
+	$(RUN) sentinel1_summary.py
+
 # Optional inputs from GSI and the static FK program.
 radar:
 	@test -n "$(GSI)" || { echo 'Use make radar GSI=directory-with-the-ten-GeoTIFFs'; exit 1; }
@@ -87,3 +93,8 @@ radar:
 
 layers:
 	$(RUN) layers.py --fk "$(FK)"
+
+# Optional input from ASF HyP3: the Sentinel-1D product, ordered and unpacked by sentinel1_hyp3.py.
+sentinel1-blocks:
+	@test -n "$(S1)" || { echo 'Use make sentinel1-blocks S1=directory-with-the-unpacked-HyP3-product'; exit 1; }
+	$(RUN) sentinel1_blocks.py "$(S1)"
